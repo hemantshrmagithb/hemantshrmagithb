@@ -18,7 +18,7 @@
 -  🌱 **Communities**: Active member of the Swift Coding Club & AWS Cloud Club.
 -  🔭 **Currently Worked On**:
     - **PU Pulse**: A prototype food delivery platform built for our college with Google AI Studio and Firebase.
-- 🚀 **Goal**: Building seamless iOS and Full-Stack experiences! 
+- 🚀 **Goal**: Building seamless iOS and Full-Stack experiences!
 
   
 <br>
