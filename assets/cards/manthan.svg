@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="534" height="424" viewBox="-7 -9 534 424" role="img">
-<title>VoteHelper AI · Ask about voter registration and get help with election procedures.</title>
+<title>Manthan · National ideas to real solutions, across five microservices.</title>
 <defs>
 <clipPath id="bounds">
 <rect x="0" y="0" width="520" height="406" rx="27" fill="#ffffff" />
@@ -46,33 +46,31 @@
 <path d="M0-10Q1 0 9 0Q1 1 0 10Q-1 1-9 0Q-1-1 0-10" fill="#ffffff" />
 </g>
 </g>
-<g transform="translate(260 96) rotate(0) scale(1)" filter="url(#shadow)">
-<g transform="translate(0 -7) rotate(-12) scale(1)" >
-<rect x="-50" y="-62" width="100" height="92" rx="8" fill="#ffffff" />
-<rect x="-33" y="-47" width="66" height="7" rx="3" fill="#ceccff" />
-<circle cx="0" cy="-13" r="20" fill="#7a65ee" />
-<path d="M-10-14l7 7 14-15" fill="none" stroke="#ffffff" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" />
+<g transform="translate(260 96)" filter="url(#shadow)">
+<g stroke="#e4deff" stroke-width="3.5" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<path d="M-34-8H-70V-45H-99M34-8H70V-45H99M-31 12H-62V46H-97M31 12H62V46H97M0 34V58"/>
 </g>
-<path d="M-80 10L-64-9H64L80 10Z" fill="#d6d0fd" />
-<rect x="-80" y="10" width="160" height="58" rx="6" fill="#ffffff" />
-<rect x="-55" y="0" width="110" height="6" rx="3" fill="#2c2866" />
-<g transform="translate(0 40) rotate(0) scale(2.1)" >
-<path d="M0-10Q1 0 9 0Q1 1 0 10Q-1 1-9 0Q-1-1 0-10" fill="#7a65ee" />
+<g fill="#fff">
+<circle cx="-100" cy="-45" r="15"/><circle cx="100" cy="-45" r="15"/>
+<circle cx="-97" cy="46" r="15"/><circle cx="97" cy="46" r="15"/>
+<circle cy="64" r="12"/>
 </g>
-<g transform="translate(62 -61) rotate(6) scale(1)" >
-<rect x="0" y="0" width="66" height="41" rx="14" fill="#ecabfb" />
-<path d="M8 39L3 51 26 37" fill="#ecabfb" />
-<circle cx="19" cy="21" r="4" fill="#2c2866" />
-<circle cx="33" cy="21" r="4" fill="#2c2866" />
-<circle cx="47" cy="21" r="4" fill="#2c2866" />
+<g fill="#7752d7">
+<circle cx="-100" cy="-45" r="7"/><circle cx="100" cy="-45" r="7"/>
+<circle cx="-97" cy="46" r="7"/><circle cx="97" cy="46" r="7"/>
+<circle cy="64" r="5"/>
 </g>
+<path d="M-20 22C-20 1-44-3-44-31A44 44 0 0 1 44-31C44-3 20 1 20 22Z" fill="#fff6df"/>
+<path d="M-12 22V-7L-25-22Q-31-36-17-34Q-6-32 0-14Q6-32 17-34Q31-36 25-22L12-7V22" fill="none" stroke="#fc9a35" stroke-width="5" stroke-linecap="round"/>
+<rect x="-20" y="19" width="40" height="21" rx="9" fill="#35266b"/>
+<path d="M-19 23H19M-17 34H17" stroke="#ded6ff" stroke-width="5.5" stroke-linecap="round"/>
 </g>
 <circle cx="477" cy="40" r="22" fill="#111528" opacity=".55"/>
 <path d="M469 48l16-16m-15 0h15v15" fill="none" stroke="#ffffff" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
 </g>
-<text x="30" y="248" font-size="38" font-weight="700" fill="#ffffff" letter-spacing="-0.8" text-anchor="start" >VoteHelper AI</text>
-<text x="30" y="290" font-size="25" font-weight="500" fill="#e1e4ef" letter-spacing="0" text-anchor="start" >Ask about voter registration and</text>
-<text x="30" y="322" font-size="25" font-weight="500" fill="#e1e4ef" letter-spacing="0" text-anchor="start" >get help with election procedures.</text>
-<text x="30" y="375" font-size="22" font-weight="620" fill="#ecabfb" letter-spacing="-0.2" text-anchor="start" >React   ·   JavaScript   ·   Gemini</text>
+<text x="30" y="248" font-size="38" font-weight="700" fill="#ffffff" letter-spacing="-0.8" text-anchor="start" >Manthan</text>
+<text x="30" y="290" font-size="25" font-weight="500" fill="#e1e4ef" letter-spacing="0" text-anchor="start" >National ideas to real solutions,</text>
+<text x="30" y="322" font-size="25" font-weight="500" fill="#e1e4ef" letter-spacing="0" text-anchor="start" >across five microservices.</text>
+<text x="30" y="375" font-size="22" font-weight="620" fill="#ecabfb" letter-spacing="-0.2" text-anchor="start" >Java 21   ·   Spring Boot   ·   Docker</text>
 </g>
 </svg>

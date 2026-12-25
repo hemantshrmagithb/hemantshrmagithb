@@ -66,6 +66,7 @@
 <text x="642" y="180" font-size="18" font-weight="720" fill="#b93711" letter-spacing="0.6" text-anchor="start" >2026</text>
 <text x="712" y="169" font-size="25" font-weight="670" fill="#141929" letter-spacing="-0.3" text-anchor="start" >Google Big Code</text>
 <text x="712" y="198" font-size="22" font-weight="500" fill="#465069" letter-spacing="0" text-anchor="start" >Top 15,000</text>
+<path d="M593 284v110" fill="none" stroke="#d5dbe8" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
 <rect x="563" y="254" width="60" height="60" rx="20" fill="#d53843" />
 <g transform="translate(593 284) rotate(0) scale(1)" >
 <path d="M-14-10L-4 0-14 10M2 10H16" fill="none" stroke="#ffffff" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" />
@@ -73,8 +74,17 @@
 <text x="642" y="290" font-size="18" font-weight="720" fill="#b93711" letter-spacing="0.6" text-anchor="start" >2026</text>
 <text x="712" y="279" font-size="25" font-weight="670" fill="#141929" letter-spacing="-0.3" text-anchor="start" >Red Hat · RH134</text>
 <text x="712" y="308" font-size="22" font-weight="500" fill="#465069" letter-spacing="0" text-anchor="start" >System Administration II</text>
+<rect x="563" y="364" width="60" height="60" rx="20" fill="#6851ca"/>
+<g transform="translate(593 394)">
+<path d="M-10-12H-18Q-18 0-8 0M10-12H18Q18 0 8 0M0 3V13M-8 14H8" fill="none" stroke="#fff" stroke-width="3.2" stroke-linecap="round"/>
+<path d="M-12-16H12Q12 5 0 5Q-12 5-12-16Z" fill="#fff"/>
+<path d="M0-13L1.6-9 6-8.5 2.8-5.5 3.6-1.6 0-3.6-3.6-1.6-2.8-5.5-6-8.5-1.6-9Z" fill="#6851ca"/>
+</g>
+<text x="642" y="400" font-size="18" font-weight="720" fill="#b93711" letter-spacing="0.6" text-anchor="start" >2026</text>
+<text x="712" y="389" font-size="25" font-weight="670" fill="#141929" letter-spacing="-0.3" text-anchor="start" >SIH Nationals</text>
+<text x="712" y="418" font-size="22" font-weight="500" fill="#465069" letter-spacing="0" text-anchor="start" >Smart India Hackathon</text>
 <path d="M532 36V420" fill="none" stroke="#d5dbe8" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
-<g transform="translate(635 366) rotate(0) scale(1)" >
+<g transform="translate(967 381) rotate(-12) scale(0.265)" >
 <path d="M0 0C46 57 166 51 126 7S55 65 237 28" fill="none" stroke="#b93711" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="4 9"/>
 <g transform="translate(286 21) rotate(-6) scale(0.46)" >
 <path d="M-125-81L-12 18 34 22Z" fill="#ffad75" />

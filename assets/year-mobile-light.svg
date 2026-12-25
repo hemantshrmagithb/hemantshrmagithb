@@ -1,10 +1,10 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="540" height="793" viewBox="0 0 540 793" role="img">
+<svg xmlns="http://www.w3.org/2000/svg" width="540" height="903" viewBox="0 0 540 903" role="img">
 <title>My 2026 journey</title>
 <defs>
 </defs>
 <style>text{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif}</style>
 <g>
-<rect x="0" y="0" width="540" height="793" rx="26" fill="#f5f6fa" />
+<rect x="0" y="0" width="540" height="903" rx="26" fill="#f5f6fa" />
 <path d="M64 64v110" fill="none" stroke="#d5dbe8" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
 <rect x="34" y="34" width="60" height="60" rx="20" fill="#ff6033" />
 <g transform="translate(64 64) rotate(0) scale(1)" >
@@ -66,6 +66,7 @@
 <text x="113" y="620" font-size="18" font-weight="720" fill="#b93711" letter-spacing="0.6" text-anchor="start" >2026</text>
 <text x="183" y="609" font-size="25" font-weight="670" fill="#141929" letter-spacing="-0.3" text-anchor="start" >Google Big Code</text>
 <text x="183" y="638" font-size="22" font-weight="500" fill="#465069" letter-spacing="0" text-anchor="start" >Top 15,000</text>
+<path d="M64 724v110" fill="none" stroke="#d5dbe8" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
 <rect x="34" y="694" width="60" height="60" rx="20" fill="#d53843" />
 <g transform="translate(64 724) rotate(0) scale(1)" >
 <path d="M-14-10L-4 0-14 10M2 10H16" fill="none" stroke="#ffffff" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" />
@@ -73,5 +74,14 @@
 <text x="113" y="730" font-size="18" font-weight="720" fill="#b93711" letter-spacing="0.6" text-anchor="start" >2026</text>
 <text x="183" y="719" font-size="25" font-weight="670" fill="#141929" letter-spacing="-0.3" text-anchor="start" >Red Hat · RH134</text>
 <text x="183" y="748" font-size="22" font-weight="500" fill="#465069" letter-spacing="0" text-anchor="start" >System Administration II</text>
+<rect x="34" y="804" width="60" height="60" rx="20" fill="#6851ca"/>
+<g transform="translate(64 834)">
+<path d="M-10-12H-18Q-18 0-8 0M10-12H18Q18 0 8 0M0 3V13M-8 14H8" fill="none" stroke="#fff" stroke-width="3.2" stroke-linecap="round"/>
+<path d="M-12-16H12Q12 5 0 5Q-12 5-12-16Z" fill="#fff"/>
+<path d="M0-13L1.6-9 6-8.5 2.8-5.5 3.6-1.6 0-3.6-3.6-1.6-2.8-5.5-6-8.5-1.6-9Z" fill="#6851ca"/>
+</g>
+<text x="113" y="840" font-size="18" font-weight="720" fill="#b93711" letter-spacing="0.6" text-anchor="start" >2026</text>
+<text x="183" y="829" font-size="25" font-weight="670" fill="#141929" letter-spacing="-0.3" text-anchor="start" >SIH Nationals</text>
+<text x="183" y="858" font-size="22" font-weight="500" fill="#465069" letter-spacing="0" text-anchor="start" >Smart India Hackathon</text>
 </g>
 </svg>
