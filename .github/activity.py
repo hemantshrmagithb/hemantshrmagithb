@@ -18,8 +18,8 @@ QUERY = """query {
 }"""
 
 THEMES = {
-    "light": ("#f5f6fa", "#19203a", "#dae1ee", "#ffb774", "#f87643", "#df4026", "#a12242"),
-    "dark": ("#1a1e2b", "#fff1dc", "#343c55", "#b34446", "#fc6944", "#ffad61", "#ffe4a9"),
+    "light": ("#f5f5f7", "#1d1d1f", "#e4e4e9", "#f8c9b8", "#f59f84", "#ec6a4a", "#c9371f"),
+    "dark": ("#16181d", "#f5f5f7", "#262930", "#6b3226", "#a8432c", "#e0593a", "#ff8a66"),
 }
 
 
@@ -41,11 +41,18 @@ def calendar_data(result):
     return cells, f'{start} – {days[-1]["date"]}'
 
 
-def canvas(title, height, bg, css, content):
-    return f"""<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 {height}" width="1080" height="{height}">
+def canvas(title, height, colors, css, content, layout=""):
+    bg, ink = colors[:2]
+    line, sub = ("#33363e", "#a5a7ae") if colors == THEMES["dark"] else ("#dcdce1", "#66666b")
+    return f"""<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 {height}" role="img">
 <title>{title}</title>
-<style>@media (prefers-reduced-motion:no-preference) {{{css}}}</style>
-<rect width="1080" height="{height}" rx="26" fill="{bg}"/>
+<style>
+text {{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;fill:{ink}}}
+.label {{fill:{sub}}}
+{layout}
+@media (prefers-reduced-motion:no-preference) {{{css}}}
+</style>
+<rect x="1" y="1" width="998" height="{height-2}" rx="24" fill="{bg}" stroke="{line}" stroke-width="1.5"/>
 {content}
 </svg>
 """
@@ -80,64 +87,106 @@ def route(cells):
 
 def snake(cells, period, colors):
     moves, eaten = route(cells)
-    left = 540 - 9 * max(x for x, _ in cells)
+    step = 928 / (1 + max(w for w, _ in cells))
+    size = step - 3.4
+    height = round(66 + 7 * step)
+    last = len(moves) - 1
+    # Start partway into the first column so the tail is visible on page load.
+    lead = 11
+    duration = last * .12
+    frames = []
+    for i, (x, y) in enumerate(moves):
+        if 0 < i < last:
+            a, b = moves[i - 1], moves[i + 1]
+            if (a[0] + b[0], a[1] + b[1]) == (2*x, 2*y):
+                continue
+        frames.append(f"{100*i/last:.4f}%{{transform:translate({step*x:.2f}px,{step*y:.2f}px)}}")
+
+    css = f"""
+      @keyframes travel {{{"".join(frames)}}}
+      .segment {{display:inline; animation:travel {duration:.2f}s linear infinite}}
+    """
     parts = []
-    # Each occupied cell fades as the head passes it. All return before the next lap.
     for (x, y), count in cells.items():
         timing = ""
         if count:
-            delay = 24 * (.86 * eaten[x, y] / (len(moves) - 1) - .90)
-            timing = f' class="cell" style="animation-delay:{delay:.3f}s"'
-        parts.append(f'<rect x="{left + 18*x - 7}" y="{31 + 18*y}" width="14" height="14" '
-                     f'rx="4" fill="{shade(colors, count)}"{timing}/>')
-    path = "M" + " ".join(f"{left+18*x},{38+18*y}" for x, y in moves)
-    css = f"""
-    @keyframes eat {{0%,90%,100% {{opacity:1}} 91%,99% {{opacity:.12}}}}
-    @keyframes slide {{0% {{offset-distance:0%}} 86%,100% {{offset-distance:100%}}}}
-    @supports (offset-path:path("M0 0L1 1")) {{
-      .cell {{animation:eat 24s linear infinite}}
-      .segment {{display:inline;offset-path:path("{path}");offset-anchor:0px 0px;
-                animation:slide 24s linear infinite}}
-    }}"""
-    for i in reversed(range(7)):
-        delay = 24 * .86 * i / (len(moves) - 1)
-        parts.append(f'<g class="segment" display="none" style="animation-delay:{delay:.3f}s">'
-                     f'<rect x="-8" y="-8" width="16" height="16" rx="5" '
-                     f'fill="{colors[1] if i == 0 else "#3984fd"}" opacity="{1-i*.11:.2f}"/>')
+            # Use a per-cell keyframe so consumed squares stay empty until the loop resets.
+            index = eaten[x, y]
+            at = 100 * index / last
+            css += (f"@keyframes eat{index} {{{at:.4f}%{{fill:{shade(colors,count)}}}"
+                    f"{at+.12:.4f}%,99%{{fill:{colors[2]}}}}}\n")
+            timing = f' style="animation-name:eat{index}" class="meal"'
+        parts.append(f'<rect x="{36+step*x:.2f}" y="{34+step*y:.2f}" width="{size:.2f}" '
+                     f'height="{size:.2f}" rx="3.5" fill="{shade(colors,count)}"{timing}/>')
+    css += (f".meal {{animation-duration:{duration:.2f}s;animation-delay:{-lead*.12:.2f}s;"
+            "animation-timing-function:linear;animation-iteration-count:infinite}")
+    parts.append(f'<clipPath id="track"><rect x="3" y="3" width="994" height="{height-6}" rx="23"/></clipPath>')
+    parts.append(f'<g clip-path="url(#track)"><g transform="translate({36+size/2:.2f} {34+size/2:.2f})">')
+    stripes = ("#ee4f2e", "#e0a83c", "#3f9468", "#3f74bd")
+    for i in reversed(range(9)):
+        radius = (size + 2 - i*.8) / 2
+        fill = stripes[(i-1) % 4] if i else colors[1]
+        parts.append(f'<g class="segment" display="none" style="animation-delay:{(i-lead)*.12:.2f}s">'
+                     f'<rect x="{-radius:.2f}" y="{-radius:.2f}" width="{2*radius:.2f}" '
+                     f'height="{2*radius:.2f}" rx="5" fill="{fill}"/>')
         if i == 0:
-            parts.append(f'<path d="M3-4v1m0 6v1" stroke="{colors[0]}" stroke-width="3"/>')
+            for y in (-3, 3):
+                parts.append(f'<circle cx="2" cy="{y}" r="2.2" fill="{colors[0]}"/>')
         parts.append("</g>")
-    return canvas(f"Contribution snake · {period}", 184, colors[0], css, "\n".join(parts))
+    parts.append("</g></g>")
+    return canvas(f"Contribution snake · {period}", height, colors, css, "\n".join(parts))
 
 
 def city(cells, period, colors):
-    # Fold 53 weeks into four districts to keep both isometric axes legible.
-    blocks = []
-    for (week, day), count in cells.items():
-        district, col = divmod(week, 14)
-        x, y = col * 2, day + district * 8
-        blocks.append((x + y, x - y, count))
-    peak = max(cells.values()) or 1
+    """Project each week along the skyline and each weekday towards the viewer."""
+    peak = max(cells.values())
+    longest = run = 0
+    for key in sorted(cells):
+        run = run + 1 if cells[key] else 0
+        longest = max(longest, run)
+    stats = [(sum(cells.values()), "contributions in 12 months"),
+             (sum(n > 0 for n in cells.values()), "active days"),
+             (longest, "day longest streak"), (peak, "on my best day")]
+    step = 888 / (1 + max(w for w, _ in cells))
+    width = step * .66
     parts = []
-    for depth, side, count in sorted(blocks):
-        x, y = 572 + side * 17, 137 + depth * 8
-        h = round(9 + 99 * sqrt(count / peak)) if count else 0
-        parts.append(f'<g transform="translate({x} {y})" fill="{shade(colors, count)}">')
-        if h:
-            parts.append(f'<g class="tower" style="animation-delay:{depth*.022:.3f}s">'
-                         f'<path d="M-23 4v{-h}l30 14v{h}Z M7 18v{-h}l16-8v{h}Z"/>'
-                         f'<path d="M-23 4v{-h}l30 14v{h}Z" fill="#311b43" opacity=".2"/>'
-                         f'<path d="M7 18v{-h}l16-8v{h}Z" fill="#301929" opacity=".4"/>')
-            for level in range(13, h - 3, 11):
-                parts.append(f'<path d="M-17 {12-level}l3 1m5 3l3 1m5 2l3 1" '
-                             'stroke="#fff6bf" stroke-width="2.2" opacity=".85"/>')
-        parts.append(f'<path d="M-23 {4-h}l16-8 30 14-16 8Z"/>')
-        parts.append("</g></g>" if h else "</g>")
+    # Paint the rear rows first. Each building is anchored to its own base.
+    for (week, day), count in sorted(cells.items(), key=lambda pair: pair[0][::-1]):
+        color = shade(colors, count)
+        height = 16 + 150 * sqrt(count / peak) if count else 0
+        x, y = 72 + week * step - 5 * day, 300 + day * 12
+        parts.append(f'<g transform="translate({x:.1f} {y})" fill="{color}">')
+        if count:
+            front = .1 if colors == THEMES["light"] else .28
+            side = .26 if colors == THEMES["light"] else .55
+            parts.append(f'<g class="tower" style="animation-delay:{week*.03+day*.04:.2f}s">')
+            wall = f'M0 0v-{height:.1f}h{width:.1f}V0Z'
+            edge = f'M{width:.1f} 0v-{height:.1f}l4.5-8v{height:.1f}Z'
+            parts.append(f'<path d="{wall} {edge}"/><path d="{wall}" fill="black" opacity="{front}"/>'
+                         f'<path d="{edge}" fill="black" opacity="{side}"/>')
+            for level in range(9, int(height)-7, 11):
+                parts.append(f'<path d="M2.5 {level-height:.1f}h{width-5:.1f}" stroke="white" '
+                             'stroke-opacity=".45" stroke-width="3" stroke-dasharray="2.4 2"/>')
+        parts.append(f'<path d="M0 {-height:.1f}l4.5-8h{width:.1f}l-4.5 8Z"/>')
+        parts.append("</g></g>" if count else "</g>")
+    compact = ("Contributions", "Active days", "Best streak", "Best day")
+    layout = """
+      .short {display:none}
+      @media (max-width:600px) {
+        .full {display:none}
+        .short {display:inline;font-size:32px}
+        .total {font-size:58px}
+      }"""
+    for i, (value, label) in enumerate(stats):
+        parts.append(f'<text class="total" x="{44+238*i}" y="70" font-size="46" font-weight="800">{value}</text>'
+                     f'<text class="label full" x="{45+238*i}" y="97" font-size="18">{label}</text>'
+                     f'<text class="label short" x="{45+238*i}" y="112">{compact[i]}</text>')
     css = """
-      @keyframes rise {from {transform:scaleY(.72)} to {transform:scaleY(1)}}
-      .tower {animation:rise 1.2s cubic-bezier(.2,.8,.2,1) backwards}
+      @keyframes rise {from {transform:scaleY(0)}}
+      .tower {animation:rise .9s cubic-bezier(.2,.9,.3,1.15) backwards}
     """
-    return canvas(f"{sum(cells.values())} contributions · {period}", 632, colors[0], css, "\n".join(parts))
+    title = " · ".join(f"{v} {label}" for v, label in stats)
+    return canvas(f"{period} · {title}", 410, colors, css, "\n".join(parts), layout)
 
 
 def generate(data, target):

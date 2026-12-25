@@ -44,7 +44,7 @@
 ## More projects
 
 <p align="center">
-  <a href="https://github.com/hemantshrmagithb/BLINKZO"><img src="assets/cards/blinkzo.svg" width="372" alt="BlinkZo · Menu planning, pantry checks and bill splitting in SwiftUI"></a>
+  <a href="https://github.com/hemantshrmagithb/BLINKZO"><img src="assets/cards/blinkzo.svg" width="372" alt="Built BlinkZo · Menu planning, pantry checks and bill splitting in SwiftUI"></a>
   <a href="https://github.com/hemantshrmagithb/VoteHelperAI"><img src="assets/cards/vote.svg" width="372" alt="VoteHelper AI · Voter registration and election questions with React and Gemini"></a>
   <a href="https://github.com/hemantshrmagithb/CORE-Centralised-Online-Redressal-Engine"><img src="assets/cards/core.svg" width="372" alt="C.O.R.E. · Complaint routing and duplicate detection with Spring Boot and Qdrant"></a>
   <a href="https://github.com/hemantshrmagithb/pu-pulse-"><img src="assets/cards/pulse.svg" width="372" alt="PU Pulse · Campus food ordering with React, TypeScript and Firebase"></a>
@@ -88,25 +88,23 @@
 
 </details>
 
-## My toolkit
+## Tools I use
 
 <p align="center">
 <picture>
   <source media="(max-width: 680px) and (prefers-color-scheme: dark)" srcset="assets/stack-mobile-dark.svg">
   <source media="(max-width: 680px)" srcset="assets/stack-mobile-light.svg">
   <source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg">
-  <img src="assets/stack-light.svg" width="100%" alt="Languages · Swift, C, C++, Java, Python and JavaScript. Development · SwiftUI, HTML, CSS, React and Tailwind CSS. Tools and cloud · Xcode, VS Code, Git, GitHub, Firebase, AWS, Google Cloud, Linux and Gemini API.">
+  <img src="assets/stack-light.svg" width="100%" alt="Swift, Xcode, Kotlin, Compose, Flutter, React Native, Python, Java, C++, JavaScript, Three.js, Spring Boot, PostgreSQL, Firebase, Flask, Pydantic, Docker, Linux, GitHub Actions, Vercel, Hugging Face, Gemini">
 </picture>
 </p>
 
-## A year on GitHub
-
-Each block represents a day. Taller buildings mark days with more [contributions](https://github.com/hemantshrmagithb?tab=overview). The snake follows the same calendar, one week at a time.
+## My year in code
 
 <p align="center">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/city-dark.svg">
-  <img src="assets/city-light.svg" width="100%" alt="Isometric contribution city for the past year, with a taller building for each busier day">
+  <img src="assets/city-light.svg" width="100%" alt="My GitHub contributions, active days, longest streak and best day over the past year, shown as a city skyline">
 </picture>
 </p>
 

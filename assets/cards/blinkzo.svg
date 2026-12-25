@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="534" height="424" viewBox="-7 -9 534 424" role="img">
-<title>BlinkZo · Plan a menu, check the pantry, and split the bill with friends.</title>
+<title>Built BlinkZo · Plan a menu, check the pantry, and split the bill with friends.</title>
 <defs>
 <clipPath id="bounds">
 <rect x="0" y="0" width="520" height="406" rx="27" fill="#ffffff" />
@@ -71,7 +71,7 @@
 <circle cx="477" cy="40" r="22" fill="#111528" opacity=".55"/>
 <path d="M469 48l16-16m-15 0h15v15" fill="none" stroke="#ffffff" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
 </g>
-<text x="30" y="248" font-size="38" font-weight="700" fill="#ffffff" letter-spacing="-0.8" text-anchor="start" >BlinkZo</text>
+<text x="30" y="248" font-size="38" font-weight="700" fill="#ffffff" letter-spacing="-0.8" text-anchor="start" >Built BlinkZo</text>
 <text x="30" y="290" font-size="25" font-weight="500" fill="#e1e4ef" letter-spacing="0" text-anchor="start" >Plan a menu, check the pantry,</text>
 <text x="30" y="322" font-size="25" font-weight="500" fill="#e1e4ef" letter-spacing="0" text-anchor="start" >and split the bill with friends.</text>
 <text x="30" y="375" font-size="22" font-weight="620" fill="#ffc658" letter-spacing="-0.2" text-anchor="start" >Swift   ·   SwiftUI   ·   MVVM</text>
