@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="82" height="44" viewBox="0 0 82 44" role="img">
+<title>X</title>
+<style>text{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif}</style>
+<rect x="1" y="1" width="80" height="42" rx="21" fill="#181a21" stroke="#494b56"/>
+<g transform="translate(11 11)">
+<path fill="#fff" fill-rule="evenodd" d="M1 1H7.6L13.1 8.5 19.5 1H22L14.3 10.1 22 21H15.45L9.5 12.8 2.5 21H0L8.3 11.2Z M4.35 2.8L16.35 19.2H18.55L6.63 2.8Z"/>
+</g>
+<text x="40" y="28" font-size="16" font-weight="630" fill="#ffffff">X</text>
+<path d="M58 26l9-9m-9 0h9v9" fill="none" stroke="#ffffff" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+</svg>

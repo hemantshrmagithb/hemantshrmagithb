@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="534" height="424" viewBox="-7 -9 534 424" role="img">
+<title>PU Pulse · Browse campus food outlets and order a meal between classes.</title>
+<defs>
+<clipPath id="bounds">
+<rect x="0" y="0" width="520" height="406" rx="27" fill="#ffffff" />
+</clipPath>
+<filter id="shadow" x="-60%" y="-60%" width="220%" height="240%">
+<feDropShadow dx="0" dy="12" stdDeviation="14" flood-color="#100d26" flood-opacity=".26"/>
+</filter>
+<linearGradient id="sky" x1="0" y1="0" x2=".85" y2="1">
+<stop offset="0.000" stop-color="#961c46"/>
+<stop offset="0.500" stop-color="#fa5960"/>
+<stop offset="1.000" stop-color="#ffb47b"/>
+</linearGradient>
+<clipPath id="art">
+<rect x="0" y="0" width="520" height="192" rx="0" fill="#ffffff" />
+</clipPath>
+</defs>
+<style>text{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif}@keyframes hover{to{transform:translateY(-9px)}}
+@keyframes wink{to{opacity:.22}}
+@keyframes flow{to{stroke-dashoffset:-80}}
+@media (prefers-reduced-motion:no-preference){
+.lift{animation:hover 4s ease-in-out infinite alternate}
+.stars{animation:wink 2.3s ease-in-out infinite alternate}
+.trail{animation:flow 7s linear infinite}}</style>
+<g clip-path="url(#bounds)">
+<rect x="0" y="0" width="520" height="406" rx="0" fill="#1b1e2c" />
+<g clip-path="url(#art)">
+<rect x="0" y="0" width="520" height="192" rx="0" fill="url(#sky)" />
+<circle cx="260" cy="200" r="137" fill="none" stroke="white" opacity=".23" stroke-width="1.5"/>
+<circle cx="260" cy="200" r="169" fill="none" stroke="white" opacity=".23" stroke-width="1.5"/>
+<circle cx="260" cy="200" r="207" fill="none" stroke="white" opacity=".23" stroke-width="1.5"/>
+<circle cx="260" cy="200" r="248" fill="none" stroke="white" opacity=".23" stroke-width="1.5"/>
+<path d="M0 192L0.0 168.0L6.5 172.9L13.0 175.6L19.5 179.6L26.0 182.0L32.5 181.4L39.0 182.1L45.5 185.5L52.0 182.7L58.5 181.5L65.0 183.1L71.5 179.4L78.0 179.4L84.5 176.6L91.0 176.2L97.5 173.5L104.0 175.1L110.5 176.0L117.0 174.7L123.5 175.8L130.0 175.5L136.5 172.7L143.0 174.8L149.5 172.9L156.0 169.9L162.5 166.5L169.0 167.0L175.5 162.4L182.0 160.3L188.5 158.0L195.0 154.8L201.5 153.6L208.0 150.2L214.5 151.4L221.0 150.4L227.5 153.7L234.0 155.5L240.5 154.9L247.0 158.1L253.5 161.5L260.0 167.5L266.5 168.1L273.0 171.2L279.5 171.7L286.0 173.8L292.5 174.0L299.0 174.2L305.5 175.1L312.0 175.0L318.5 176.2L325.0 175.3L331.5 176.7L338.0 177.1L344.5 178.7L351.0 178.7L357.5 178.2L364.0 182.6L370.5 184.4L377.0 185.3L383.5 184.5L390.0 184.9L396.5 182.0L403.0 182.8L409.5 179.4L416.0 175.2L422.5 170.8L429.0 170.3L435.5 167.2L442.0 160.1L448.5 160.0L455.0 156.1L461.5 153.4L468.0 153.1L474.5 154.9L481.0 155.9L487.5 153.7L494.0 157.4L500.5 156.7L507.0 160.9L513.5 160.7L520.0 163.9V192Z" fill="#961c46"  opacity=".28"/>
+<g class="stars">
+<g transform="translate(88 47) rotate(0) scale(0.9)" >
+<path d="M0-10Q1 0 9 0Q1 1 0 10Q-1 1-9 0Q-1-1 0-10" fill="#ffffff" />
+</g>
+<g transform="translate(139 123) rotate(0) scale(0.7)" >
+<path d="M0-10Q1 0 9 0Q1 1 0 10Q-1 1-9 0Q-1-1 0-10" fill="#ffffff" />
+</g>
+<g transform="translate(386 36) rotate(0) scale(0.6)" >
+<path d="M0-10Q1 0 9 0Q1 1 0 10Q-1 1-9 0Q-1-1 0-10" fill="#ffffff" />
+</g>
+<g transform="translate(442 118) rotate(0) scale(1.0)" >
+<path d="M0-10Q1 0 9 0Q1 1 0 10Q-1 1-9 0Q-1-1 0-10" fill="#ffffff" />
+</g>
+</g>
+<g transform="translate(260 96) rotate(0) scale(1)" filter="url(#shadow)">
+<circle cx="0" cy="-32" r="12" fill="#ffffff" />
+<path d="M-82 35A82 73 0 0 1 82 35Z" fill="#fff4df" />
+<path d="M-58 10Q-48-8-28-14" fill="none" stroke="#fa5960" stroke-width="6" stroke-linejoin="round" stroke-linecap="round" />
+<rect x="-96" y="34" width="192" height="12" rx="6" fill="#ffffff" />
+<path d="M-68 46H68L52 58H-52Z" fill="#ffc38f" />
+<path d="M-37 -43q-8-8 0-19t0-18" fill="none" stroke="#ffffff" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M0 -43q-8-8 0-19t0-18" fill="none" stroke="#ffffff" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M37 -43q-8-8 0-19t0-18" fill="none" stroke="#ffffff" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M-119 21h-37M-104 1h-32M-110 42h-15" fill="none" stroke="#ffffff" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" />
+</g>
+<circle cx="477" cy="40" r="22" fill="#111528" opacity=".55"/>
+<path d="M469 48l16-16m-15 0h15v15" fill="none" stroke="#ffffff" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+</g>
+<text x="30" y="248" font-size="38" font-weight="700" fill="#ffffff" letter-spacing="-0.8" text-anchor="start" >PU Pulse</text>
+<text x="30" y="290" font-size="25" font-weight="500" fill="#e1e4ef" letter-spacing="0" text-anchor="start" >Browse campus food outlets and</text>
+<text x="30" y="322" font-size="25" font-weight="500" fill="#e1e4ef" letter-spacing="0" text-anchor="start" >order a meal between classes.</text>
+<text x="30" y="375" font-size="22" font-weight="620" fill="#ffb47b" letter-spacing="-0.2" text-anchor="start" >TypeScript   ·   React   ·   Firebase</text>
+</g>
+</svg>

@@ -1,0 +1,101 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="456" viewBox="0 0 1080 456" role="img">
+<title>My 2026 journey</title>
+<defs>
+</defs>
+<style>text{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif}</style>
+<g>
+<rect x="0" y="0" width="1080" height="456" rx="26" fill="#f5f6fa" />
+<path d="M64 64v110" fill="none" stroke="#d5dbe8" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+<rect x="34" y="34" width="60" height="60" rx="20" fill="#ff6033" />
+<g transform="translate(64 64) rotate(0) scale(1)" >
+<g transform="translate(0 2) rotate(-5) scale(0.23)" >
+<path d="M-125-81L-12 18 34 22Z" fill="#ffad75" />
+<path d="M-125-81L-45 21 35 23Z" fill="#ff6743" />
+<path d="M-105 48L-27 9 73 1-25 35Z" fill="#fff1d8" />
+<path d="M-108 68L-41 16 25 19-18 37Z" fill="#ff9268" />
+<path d="M-52 13L36 2 67-23 100-17 71-10 39 17-20 33Z" fill="#ffffff" />
+<path d="M-28 28L-64-117 37 11Z" fill="#fff8e9" />
+<path d="M-28 28L-64-117 1 17Z" fill="#ffc39b" />
+<path d="M-28 28L37 11 62-6 36 24-15 36Z" fill="#ffd4b3" />
+</g>
+</g>
+<text x="113" y="70" font-size="18" font-weight="720" fill="#b93711" letter-spacing="0.6" text-anchor="start" >MAR</text>
+<text x="183" y="59" font-size="25" font-weight="670" fill="#141929" letter-spacing="-0.3" text-anchor="start" >Swift Student Challenge</text>
+<text x="183" y="88" font-size="22" font-weight="500" fill="#465069" letter-spacing="0" text-anchor="start" >Participated with HealthRecall</text>
+<path d="M64 174v110" fill="none" stroke="#d5dbe8" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+<rect x="34" y="144" width="60" height="60" rx="20" fill="#df7c12" />
+<g transform="translate(64 174) rotate(0) scale(1)" >
+<circle cx="-11" cy="3" r="10" fill="#ffffff" />
+<circle cx="1" cy="-3" r="14" fill="#ffffff" />
+<circle cx="14" cy="4" r="9" fill="#ffffff" />
+<rect x="-12" y="1" width="26" height="12" rx="3" fill="#ffffff" />
+</g>
+<text x="113" y="180" font-size="18" font-weight="720" fill="#b93711" letter-spacing="0.6" text-anchor="start" >APR</text>
+<text x="183" y="169" font-size="25" font-weight="670" fill="#141929" letter-spacing="-0.3" text-anchor="start" >AWS Academy</text>
+<text x="183" y="198" font-size="22" font-weight="500" fill="#465069" letter-spacing="0" text-anchor="start" >Cloud Foundations</text>
+<path d="M64 284v110" fill="none" stroke="#d5dbe8" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+<rect x="34" y="254" width="60" height="60" rx="20" fill="#416df2" />
+<g transform="translate(64 284) rotate(0) scale(1)" >
+<path d="M-7-10L-18 0-7 10M7-10L18 0 7 10M-3 15L4-15" fill="none" stroke="#ffffff" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" />
+</g>
+<text x="113" y="290" font-size="18" font-weight="720" fill="#b93711" letter-spacing="0.6" text-anchor="start" >JUL</text>
+<text x="183" y="279" font-size="25" font-weight="670" fill="#141929" letter-spacing="-0.3" text-anchor="start" >SwiftDidLoad</text>
+<text x="183" y="308" font-size="22" font-weight="500" fill="#465069" letter-spacing="0" text-anchor="start" >Hackathon in New Delhi</text>
+<rect x="34" y="364" width="60" height="60" rx="20" fill="#d53843" />
+<g transform="translate(64 394) rotate(0) scale(1)" >
+<path d="M-14-10L-4 0-14 10M2 10H16" fill="none" stroke="#ffffff" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" />
+</g>
+<text x="113" y="400" font-size="18" font-weight="720" fill="#b93711" letter-spacing="0.6" text-anchor="start" >SEP</text>
+<text x="183" y="389" font-size="25" font-weight="670" fill="#141929" letter-spacing="-0.3" text-anchor="start" >Red Hat · RH124</text>
+<text x="183" y="418" font-size="22" font-weight="500" fill="#465069" letter-spacing="0" text-anchor="start" >System Administration I</text>
+<path d="M593 64v110" fill="none" stroke="#d5dbe8" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+<rect x="563" y="34" width="60" height="60" rx="20" fill="#894fb3" />
+<g transform="translate(593 64) rotate(0) scale(1)" >
+<text x="0" y="6" font-size="19" font-weight="700" fill="#ffffff" letter-spacing="-1" text-anchor="middle" >odoo</text>
+</g>
+<text x="642" y="70" font-size="18" font-weight="720" fill="#b93711" letter-spacing="0.6" text-anchor="start" >2026</text>
+<text x="712" y="59" font-size="25" font-weight="670" fill="#141929" letter-spacing="-0.3" text-anchor="start" >Odoo Hackathon</text>
+<text x="712" y="88" font-size="22" font-weight="500" fill="#465069" letter-spacing="0" text-anchor="start" >Hackathon participant</text>
+<path d="M593 174v110" fill="none" stroke="#d5dbe8" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+<rect x="563" y="144" width="60" height="60" rx="20" fill="#197eb4" />
+<g transform="translate(593 174) rotate(0) scale(1)" >
+<g transform="translate(0 0) rotate(0) scale(2.2)" >
+<path d="M0-10Q1 0 9 0Q1 1 0 10Q-1 1-9 0Q-1-1 0-10" fill="#ffffff" />
+</g>
+</g>
+<text x="642" y="180" font-size="18" font-weight="720" fill="#b93711" letter-spacing="0.6" text-anchor="start" >2026</text>
+<text x="712" y="169" font-size="25" font-weight="670" fill="#141929" letter-spacing="-0.3" text-anchor="start" >Google Big Code</text>
+<text x="712" y="198" font-size="22" font-weight="500" fill="#465069" letter-spacing="0" text-anchor="start" >Top 15,000</text>
+<path d="M593 284v110" fill="none" stroke="#d5dbe8" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+<rect x="563" y="254" width="60" height="60" rx="20" fill="#d53843" />
+<g transform="translate(593 284) rotate(0) scale(1)" >
+<path d="M-14-10L-4 0-14 10M2 10H16" fill="none" stroke="#ffffff" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" />
+</g>
+<text x="642" y="290" font-size="18" font-weight="720" fill="#b93711" letter-spacing="0.6" text-anchor="start" >2026</text>
+<text x="712" y="279" font-size="25" font-weight="670" fill="#141929" letter-spacing="-0.3" text-anchor="start" >Red Hat · RH134</text>
+<text x="712" y="308" font-size="22" font-weight="500" fill="#465069" letter-spacing="0" text-anchor="start" >System Administration II</text>
+<rect x="563" y="364" width="60" height="60" rx="20" fill="#6851ca"/>
+<g transform="translate(593 394)">
+<path d="M-10-12H-18Q-18 0-8 0M10-12H18Q18 0 8 0M0 3V13M-8 14H8" fill="none" stroke="#fff" stroke-width="3.2" stroke-linecap="round"/>
+<path d="M-12-16H12Q12 5 0 5Q-12 5-12-16Z" fill="#fff"/>
+<path d="M0-13L1.6-9 6-8.5 2.8-5.5 3.6-1.6 0-3.6-3.6-1.6-2.8-5.5-6-8.5-1.6-9Z" fill="#6851ca"/>
+</g>
+<text x="642" y="400" font-size="18" font-weight="720" fill="#b93711" letter-spacing="0.6" text-anchor="start" >2026</text>
+<text x="712" y="389" font-size="25" font-weight="670" fill="#141929" letter-spacing="-0.3" text-anchor="start" >SIH Nationals</text>
+<text x="712" y="418" font-size="22" font-weight="500" fill="#465069" letter-spacing="0" text-anchor="start" >Smart India Hackathon</text>
+<path d="M532 36V420" fill="none" stroke="#d5dbe8" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+<g transform="translate(967 381) rotate(-12) scale(0.265)" >
+<path d="M0 0C46 57 166 51 126 7S55 65 237 28" fill="none" stroke="#b93711" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="4 9"/>
+<g transform="translate(286 21) rotate(-6) scale(0.46)" >
+<path d="M-125-81L-12 18 34 22Z" fill="#ffad75" />
+<path d="M-125-81L-45 21 35 23Z" fill="#ff6743" />
+<path d="M-105 48L-27 9 73 1-25 35Z" fill="#fff1d8" />
+<path d="M-108 68L-41 16 25 19-18 37Z" fill="#ff9268" />
+<path d="M-52 13L36 2 67-23 100-17 71-10 39 17-20 33Z" fill="#ffffff" />
+<path d="M-28 28L-64-117 37 11Z" fill="#fff8e9" />
+<path d="M-28 28L-64-117 1 17Z" fill="#ffc39b" />
+<path d="M-28 28L37 11 62-6 36 24-15 36Z" fill="#ffd4b3" />
+</g>
+</g>
+</g>
+</svg>
