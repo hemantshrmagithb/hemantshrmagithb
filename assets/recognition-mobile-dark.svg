@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="210" viewBox="0 0 600 210" role="img">
+<title>Top 15,000 · Google Big Code 2026</title>
+<defs>
+<linearGradient id="gold" x2=".32" y2="1">
+<stop offset="0.000" stop-color="#ffbc68"/>
+<stop offset="0.500" stop-color="#fc6729"/>
+<stop offset="1.000" stop-color="#db3621"/>
+</linearGradient>
+</defs>
+<style>text{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif}</style>
+<g>
+<rect x="0" y="0" width="600" height="210" rx="28" fill="#271f29" />
+<g transform="translate(125 105.0) rotate(0) scale(0.95)" >
+<path d="M-31-33H-55Q-56 8-24 6M31-33H55Q56 8 24 6" fill="none" stroke="#fc6729" stroke-width="7" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M-38-46H38Q36 12 6 16V32L23 38V44H-23V38L-6 32V16Q-36 12-38-46Z" fill="url(#gold)" />
+<g transform="translate(0 -18) rotate(0) scale(1.7)" >
+<path d="M0-10Q1 0 9 0Q1 1 0 10Q-1 1-9 0Q-1-1 0-10" fill="#ffffff" />
+</g>
+<g transform="translate(-67 -46) rotate(0) scale(0.8)" >
+<path d="M0-10Q1 0 9 0Q1 1 0 10Q-1 1-9 0Q-1-1 0-10" fill="#ffbc68" />
+</g>
+<g transform="translate(65 20) rotate(0) scale(1.0)" >
+<path d="M0-10Q1 0 9 0Q1 1 0 10Q-1 1-9 0Q-1-1 0-10" fill="#fc6729" />
+</g>
+<g transform="scale(-1 1)">
+<path d="M28 54Q94 44 90-30" fill="none" stroke="#fc6729" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+<g transform="translate(45 50) rotate(62) scale(0.78)" >
+<path d="M0 0Q2-15-14-21Q-12-5 0 0M0 0Q4-15 19-13Q15-1 0 0" fill="#fc6729" />
+</g>
+<g transform="translate(61 42) rotate(47) scale(0.78)" >
+<path d="M0 0Q2-15-14-21Q-12-5 0 0M0 0Q4-15 19-13Q15-1 0 0" fill="#fc6729" />
+</g>
+<g transform="translate(76 28) rotate(30) scale(0.78)" >
+<path d="M0 0Q2-15-14-21Q-12-5 0 0M0 0Q4-15 19-13Q15-1 0 0" fill="#fc6729" />
+</g>
+<g transform="translate(85 10) rotate(15) scale(0.78)" >
+<path d="M0 0Q2-15-14-21Q-12-5 0 0M0 0Q4-15 19-13Q15-1 0 0" fill="#fc6729" />
+</g>
+<g transform="translate(90 -10) rotate(0) scale(0.78)" >
+<path d="M0 0Q2-15-14-21Q-12-5 0 0M0 0Q4-15 19-13Q15-1 0 0" fill="#fc6729" />
+</g>
+</g>
+<g transform="scale(1 1)">
+<path d="M28 54Q94 44 90-30" fill="none" stroke="#fc6729" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+<g transform="translate(45 50) rotate(62) scale(0.78)" >
+<path d="M0 0Q2-15-14-21Q-12-5 0 0M0 0Q4-15 19-13Q15-1 0 0" fill="#fc6729" />
+</g>
+<g transform="translate(61 42) rotate(47) scale(0.78)" >
+<path d="M0 0Q2-15-14-21Q-12-5 0 0M0 0Q4-15 19-13Q15-1 0 0" fill="#fc6729" />
+</g>
+<g transform="translate(76 28) rotate(30) scale(0.78)" >
+<path d="M0 0Q2-15-14-21Q-12-5 0 0M0 0Q4-15 19-13Q15-1 0 0" fill="#fc6729" />
+</g>
+<g transform="translate(85 10) rotate(15) scale(0.78)" >
+<path d="M0 0Q2-15-14-21Q-12-5 0 0M0 0Q4-15 19-13Q15-1 0 0" fill="#fc6729" />
+</g>
+<g transform="translate(90 -10) rotate(0) scale(0.78)" >
+<path d="M0 0Q2-15-14-21Q-12-5 0 0M0 0Q4-15 19-13Q15-1 0 0" fill="#fc6729" />
+</g>
+</g>
+</g>
+<text x="247" y="87" font-size="53" font-weight="730" fill="#fafaff" letter-spacing="-1.7" text-anchor="start" >Top 15,000</text>
+<text x="247" y="145" font-size="29" font-weight="650" fill="#ff966e" letter-spacing="-0.6" text-anchor="start" >Google Big Code 2026</text>
+</g>
+</svg>

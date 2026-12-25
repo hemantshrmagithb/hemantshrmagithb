@@ -1,0 +1,161 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="780" viewBox="0 0 640 780" role="img">
+<title>HealthRecall · Private, offline observations, weekly reflection and Doctor Recall Mode</title>
+<defs>
+<clipPath id="bounds">
+<rect x="0" y="0" width="640" height="780" rx="38" fill="#ffffff" />
+</clipPath>
+<filter id="shadow" x="-60%" y="-60%" width="220%" height="240%">
+<feDropShadow dx="0" dy="12" stdDeviation="14" flood-color="#100d26" flood-opacity=".26"/>
+</filter>
+<linearGradient id="metal" x2="1" y2=".55">
+<stop offset="0.000" stop-color="#ffefdc"/>
+<stop offset="0.250" stop-color="#827a8a"/>
+<stop offset="0.500" stop-color="#f1d5c7"/>
+<stop offset="0.750" stop-color="#776c81"/>
+<stop offset="1.000" stop-color="#fceadd"/>
+</linearGradient>
+<linearGradient id="ice" x1=".18" y1=".22" x2="1" y2=".9">
+<stop offset="0.000" stop-color="#ecf8ff"/>
+<stop offset="0.500" stop-color="#dbeaff"/>
+<stop offset="1.000" stop-color="#91c7ff"/>
+</linearGradient>
+<linearGradient id="blue" x2="0" y2="1">
+<stop offset="0.000" stop-color="#168dff"/>
+<stop offset="1.000" stop-color="#1252ca"/>
+</linearGradient>
+<clipPath id="app">
+<rect x="10" y="10" width="284" height="562" rx="38" fill="#ffffff" />
+</clipPath>
+</defs>
+<style>text{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif}@keyframes hover{to{transform:translateY(-9px)}}
+@keyframes wink{to{opacity:.22}}
+@keyframes flow{to{stroke-dashoffset:-80}}
+@media (prefers-reduced-motion:no-preference){
+.lift{animation:hover 4s ease-in-out infinite alternate}
+.stars{animation:wink 2.3s ease-in-out infinite alternate}
+.trail{animation:flow 7s linear infinite}}</style>
+<g clip-path="url(#bounds)">
+<rect x="0" y="0" width="640" height="780" rx="0" fill="url(#ice)" />
+<g transform="translate(320 568) rotate(0) scale(1)" >
+<circle cx="0" cy="0" r="151" fill="none" stroke="white" stroke-width="1.8" opacity=".58"/>
+<circle cx="0" cy="0" r="198" fill="none" stroke="white" stroke-width="1.8" opacity=".58"/>
+<circle cx="0" cy="0" r="245" fill="none" stroke="white" stroke-width="1.8" opacity=".58"/>
+<circle cx="0" cy="0" r="292" fill="none" stroke="white" stroke-width="1.8" opacity=".58"/>
+<circle cx="0" cy="0" r="339" fill="none" stroke="white" stroke-width="1.8" opacity=".58"/>
+<circle cx="0" cy="0" r="386" fill="none" stroke="white" stroke-width="1.8" opacity=".58"/>
+<circle cx="0" cy="0" r="433" fill="none" stroke="white" stroke-width="1.8" opacity=".58"/>
+<circle cx="0" cy="0" r="480" fill="none" stroke="white" stroke-width="1.8" opacity=".58"/>
+</g>
+<path d="M0 740H85l18-19 18 19h60l25-57 43 111 35-78 23 24h900" fill="none" stroke="#ffffff" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" opacity=".78"/>
+<g transform="translate(54 40) rotate(0) scale(0.83)" >
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" x="-5" y="-5" width="82" height="82" role="img" aria-label="HealthRecall Logo">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#3B9EFF"/>
+      <stop offset="100%" stop-color="#0A66E6"/>
+    </linearGradient>
+    <linearGradient id="cardGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.98"/>
+      <stop offset="100%" stop-color="#F0F6FF" stop-opacity="0.94"/>
+    </linearGradient>
+    <filter id="softShadow" x="-15%" y="-15%" width="130%" height="135%">
+      <feDropShadow dx="0" dy="6" stdDeviation="7" flood-color="#042E73" flood-opacity="0.22"/>
+    </filter>
+  </defs>
+
+  <!-- App Icon Squircle -->
+  <rect x="8" y="8" width="144" height="144" rx="34" fill="url(#bgGrad)"/>
+  <rect x="8.75" y="8.75" width="142.5" height="142.5" rx="33.25" fill="none" stroke="#FFFFFF" stroke-opacity="0.22" stroke-width="1.5"/>
+
+  <!-- Layered Memory Card -->
+  <rect x="38" y="34" width="84" height="92" rx="18" fill="#FFFFFF" fill-opacity="0.22" transform="rotate(-4 80 80)"/>
+  <rect x="38" y="34" width="84" height="92" rx="18" fill="url(#cardGrad)" filter="url(#softShadow)"/>
+
+  <!-- Recall Pulse Line -->
+  <path d="M49 77 H63 L70 61 L79 93 L88 68 L94 77 H111" fill="none" stroke="#0A66E6" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- Subtle Memory Lines -->
+  <rect x="52" y="103" width="34" height="5" rx="2.5" fill="#94B8E8"/>
+  <rect x="91" y="103" width="17" height="5" rx="2.5" fill="#C7DCF7"/>
+
+  <!-- Privacy Dot -->
+  <circle cx="107" cy="48" r="5" fill="#34C759"/>
+</svg>
+<text x="100" y="48" font-size="21" font-weight="700" fill="#1258c4" letter-spacing="2.2" text-anchor="start" >SWIFT   /   SWIFTUI</text>
+<text x="-3" y="170" font-size="88" font-weight="740" fill="#102947" letter-spacing="-2.2" text-anchor="start" >HealthRecall</text>
+<text x="0" y="231" font-size="36" font-weight="550" fill="#485d7b" letter-spacing="-0.6" text-anchor="start" >What did you feel?</text>
+<text x="0" y="276" font-size="36" font-weight="550" fill="#485d7b" letter-spacing="-0.6" text-anchor="start" >When did it start?</text>
+<g transform="translate(0 331) rotate(0) scale(1)" >
+<path d="M6 13V9A8 8 0 0 1 22 9V13" fill="none" stroke="#1258c4" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+<rect x="0" y="12" width="28" height="21" rx="5" fill="#1258c4" />
+<circle cx="14" cy="22" r="3" fill="#ffffff" />
+</g>
+<text x="42" y="357" font-size="25" font-weight="650" fill="#1258c4" letter-spacing="-0.2" text-anchor="start" >Offline  ·  On your iPhone</text>
+</g>
+<g transform="translate(320 568) rotate(0) scale(0.89)" >
+<g transform="translate(-123 -245) rotate(6) scale(1)" >
+<rect x="-2" y="54" width="4" height="26" rx="2" fill="#bcabba" />
+<rect x="-2" y="95" width="4" height="45" rx="2" fill="#b3a7bf" />
+<rect x="302" y="106" width="5" height="55" rx="2" fill="#dbbeb4" />
+<rect x="0" y="0" width="304" height="582" rx="41" fill="url(#metal)" filter="url(#shadow)"/>
+<rect x="4" y="4" width="296" height="574" rx="38" fill="#080917" />
+<g clip-path="url(#app)">
+<rect x="0" y="0" width="304" height="582" rx="0" fill="#f3f6fc" />
+<text x="32" y="34" font-size="13" font-weight="700" fill="#102947" letter-spacing="0" text-anchor="start" >9:41</text>
+<rect x="239" y="24" width="22" height="10" rx="3" fill="#102947" />
+<text x="33" y="92" font-size="32" font-weight="750" fill="#102947" letter-spacing="-0.8" text-anchor="start" >My week</text>
+<circle cx="254" cy="80" r="18" fill="#1258c4" />
+<path d="M246 80H262M254 72V88" fill="none" stroke="#ffffff" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" />
+<rect x="29" y="118" width="246" height="155" rx="23" fill="url(#blue)" />
+<text x="49" y="154" font-size="19" font-weight="650" fill="#ffffff" letter-spacing="0" text-anchor="start" >Daily observations</text>
+<rect x="53" y="197" width="15" height="34" rx="7" fill="#ffffff" opacity=".95"/>
+<text x="61" y="254" font-size="13" font-weight="600" fill="#ffffff" letter-spacing="0" text-anchor="middle" >M</text>
+<rect x="83" y="208" width="15" height="23" rx="7" fill="#ffffff" opacity=".95"/>
+<text x="91" y="254" font-size="13" font-weight="600" fill="#ffffff" letter-spacing="0" text-anchor="middle" >T</text>
+<rect x="113" y="180" width="15" height="51" rx="7" fill="#ffffff" opacity=".95"/>
+<text x="121" y="254" font-size="13" font-weight="600" fill="#ffffff" letter-spacing="0" text-anchor="middle" >W</text>
+<rect x="143" y="205" width="15" height="26" rx="7" fill="#ffffff" opacity=".95"/>
+<text x="151" y="254" font-size="13" font-weight="600" fill="#ffffff" letter-spacing="0" text-anchor="middle" >T</text>
+<rect x="173" y="174" width="15" height="57" rx="7" fill="#ffffff" opacity=".95"/>
+<text x="181" y="254" font-size="13" font-weight="600" fill="#ffffff" letter-spacing="0" text-anchor="middle" >F</text>
+<rect x="203" y="189" width="15" height="42" rx="7" fill="#ffffff" opacity=".95"/>
+<text x="211" y="254" font-size="13" font-weight="600" fill="#ffffff" letter-spacing="0" text-anchor="middle" >S</text>
+<rect x="233" y="215" width="15" height="16" rx="7" fill="#ffffff" opacity=".95"/>
+<text x="241" y="254" font-size="13" font-weight="600" fill="#ffffff" letter-spacing="0" text-anchor="middle" >S</text>
+<text x="46" y="313" font-size="25" font-weight="700" fill="#102947" letter-spacing="0" text-anchor="start" >Today</text>
+<rect x="29" y="333" width="246" height="103" rx="20" fill="#ffffff" />
+<text x="48" y="371" font-size="20" font-weight="680" fill="#102947" letter-spacing="0" text-anchor="start" >Mild headache</text>
+<text x="48" y="403" font-size="17" font-weight="500" fill="#485d7b" letter-spacing="0" text-anchor="start" >After a late night</text>
+<rect x="29" y="454" width="246" height="78" rx="20" fill="#ffffff" />
+<text x="48" y="500" font-size="19" font-weight="650" fill="#1258c4" letter-spacing="0" text-anchor="start" >Doctor Recall Mode</text>
+</g>
+<rect x="117.0" y="19" width="70" height="20" rx="11" fill="#090914" />
+<circle cx="175.0" cy="29" r="4" fill="#1e223b" />
+<circle cx="176.0" cy="28" r="1" fill="#565772" />
+</g>
+<g transform="translate(-304 -53) rotate(0) scale(1)" >
+<g class="lift">
+<rect x="0" y="0" width="193" height="88" rx="22" fill="#ffffff" filter="url(#shadow)"/>
+<g transform="translate(37 44) rotate(0) scale(1)" >
+<path d="M13-14A19 19 0 1 0 11 15A17 17 0 0 1 13-14" fill="#6875eb" />
+<g transform="translate(11 -8) rotate(0) scale(0.6)" >
+<path d="M0-10Q1 0 9 0Q1 1 0 10Q-1 1-9 0Q-1-1 0-10" fill="#6875eb" />
+</g>
+</g>
+<text x="70" y="34" font-size="17" font-weight="550" fill="#485d7b" letter-spacing="0" text-anchor="start" >Sleep</text>
+<text x="70" y="62" font-size="21" font-weight="680" fill="#102947" letter-spacing="0" text-anchor="start" >Late night</text>
+</g>
+</g>
+<g transform="translate(108 77) rotate(0) scale(1)" >
+<g class="lift">
+<rect x="0" y="0" width="193" height="88" rx="22" fill="#ffffff" filter="url(#shadow)"/>
+<g transform="translate(37 44) rotate(0) scale(1)" >
+<path d="M6-20L-13 4H-2L-7 21 14-5H3Z" fill="#ff7239" />
+</g>
+<text x="70" y="34" font-size="17" font-weight="550" fill="#485d7b" letter-spacing="0" text-anchor="start" >Energy</text>
+<text x="70" y="62" font-size="21" font-weight="680" fill="#102947" letter-spacing="0" text-anchor="start" >Low</text>
+</g>
+</g>
+</g>
+</g>
+</svg>

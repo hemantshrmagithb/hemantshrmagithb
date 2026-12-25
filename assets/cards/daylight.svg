@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="534" height="424" viewBox="-7 -9 534 424" role="img">
+<title>Daylight · See how the weather changes by the hour or plan a week ahead.</title>
+<defs>
+<clipPath id="bounds">
+<rect x="0" y="0" width="520" height="406" rx="27" fill="#ffffff" />
+</clipPath>
+<filter id="shadow" x="-60%" y="-60%" width="220%" height="240%">
+<feDropShadow dx="0" dy="12" stdDeviation="14" flood-color="#100d26" flood-opacity=".26"/>
+</filter>
+<linearGradient id="sky" x1="0" y1="0" x2=".85" y2="1">
+<stop offset="0.000" stop-color="#393d89"/>
+<stop offset="0.500" stop-color="#ff8774"/>
+<stop offset="1.000" stop-color="#ffde85"/>
+</linearGradient>
+<clipPath id="art">
+<rect x="0" y="0" width="520" height="192" rx="0" fill="#ffffff" />
+</clipPath>
+</defs>
+<style>text{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif}@keyframes hover{to{transform:translateY(-9px)}}
+@keyframes wink{to{opacity:.22}}
+@keyframes flow{to{stroke-dashoffset:-80}}
+@media (prefers-reduced-motion:no-preference){
+.lift{animation:hover 4s ease-in-out infinite alternate}
+.stars{animation:wink 2.3s ease-in-out infinite alternate}
+.trail{animation:flow 7s linear infinite}}</style>
+<g clip-path="url(#bounds)">
+<rect x="0" y="0" width="520" height="406" rx="0" fill="#1b1e2c" />
+<g clip-path="url(#art)">
+<rect x="0" y="0" width="520" height="192" rx="0" fill="url(#sky)" />
+<circle cx="260" cy="200" r="137" fill="none" stroke="white" opacity=".23" stroke-width="1.5"/>
+<circle cx="260" cy="200" r="169" fill="none" stroke="white" opacity=".23" stroke-width="1.5"/>
+<circle cx="260" cy="200" r="207" fill="none" stroke="white" opacity=".23" stroke-width="1.5"/>
+<circle cx="260" cy="200" r="248" fill="none" stroke="white" opacity=".23" stroke-width="1.5"/>
+<path d="M0 192L0.0 169.5L6.5 173.7L13.0 177.3L19.5 180.9L26.0 182.5L32.5 184.9L39.0 182.2L45.5 184.0L52.0 185.4L58.5 183.1L65.0 182.7L71.5 178.0L78.0 177.9L84.5 175.7L91.0 175.8L97.5 175.2L104.0 172.6L110.5 173.4L117.0 173.8L123.5 176.5L130.0 175.9L136.5 173.1L143.0 174.9L149.5 171.0L156.0 171.1L162.5 166.8L169.0 163.6L175.5 164.0L182.0 158.3L188.5 155.3L195.0 155.8L201.5 153.4L208.0 149.8L214.5 152.1L221.0 150.8L227.5 152.7L234.0 152.8L240.5 158.3L247.0 160.3L253.5 164.5L260.0 167.2L266.5 167.6L273.0 170.2L279.5 171.2L286.0 172.4L292.5 172.8L299.0 174.0L305.5 175.2L312.0 172.7L318.5 175.2L325.0 173.9L331.5 174.2L338.0 176.9L344.5 176.6L351.0 177.3L357.5 179.5L364.0 182.0L370.5 180.8L377.0 185.6L383.5 182.3L390.0 185.0L396.5 184.5L403.0 179.6L409.5 180.2L416.0 175.5L422.5 172.9L429.0 166.9L435.5 163.4L442.0 160.5L448.5 160.6L455.0 155.2L461.5 155.8L468.0 155.7L474.5 155.6L481.0 153.8L487.5 154.9L494.0 157.0L500.5 159.6L507.0 158.5L513.5 162.4L520.0 163.6V192Z" fill="#393d89"  opacity=".28"/>
+<g class="stars">
+<g transform="translate(88 47) rotate(0) scale(0.9)" >
+<path d="M0-10Q1 0 9 0Q1 1 0 10Q-1 1-9 0Q-1-1 0-10" fill="#ffffff" />
+</g>
+<g transform="translate(139 123) rotate(0) scale(0.7)" >
+<path d="M0-10Q1 0 9 0Q1 1 0 10Q-1 1-9 0Q-1-1 0-10" fill="#ffffff" />
+</g>
+<g transform="translate(386 36) rotate(0) scale(0.6)" >
+<path d="M0-10Q1 0 9 0Q1 1 0 10Q-1 1-9 0Q-1-1 0-10" fill="#ffffff" />
+</g>
+<g transform="translate(442 118) rotate(0) scale(1.0)" >
+<path d="M0-10Q1 0 9 0Q1 1 0 10Q-1 1-9 0Q-1-1 0-10" fill="#ffffff" />
+</g>
+</g>
+<g transform="translate(260 96) rotate(0) scale(1)" filter="url(#shadow)">
+<circle cx="0" cy="-15" r="64" fill="#ffe49d" />
+<g transform="translate(-260 -90) rotate(0) scale(1)" >
+<path d="M0 180L0.0 91.5L6.5 95.4L13.0 97.7L19.5 100.4L26.0 102.2L32.5 106.0L39.0 104.2L45.5 103.8L52.0 103.7L58.5 102.7L65.0 101.6L71.5 99.9L78.0 97.9L84.5 97.4L91.0 96.4L97.5 96.7L104.0 95.0L110.5 94.4L117.0 95.1L123.5 96.5L130.0 95.9L136.5 96.9L143.0 96.5L149.5 93.8L156.0 90.9L162.5 91.1L169.0 88.6L175.5 84.4L182.0 82.5L188.5 78.4L195.0 78.3L201.5 76.1L208.0 74.8L214.5 75.0L221.0 72.7L227.5 75.1L234.0 77.7L240.5 80.3L247.0 81.6L253.5 83.5L260.0 88.2L266.5 88.8L273.0 93.3L279.5 92.3L286.0 95.2L292.5 96.0L299.0 94.9L305.5 96.2L312.0 96.2L318.5 95.6L325.0 97.6L331.5 97.8L338.0 98.6L344.5 97.1L351.0 97.6L357.5 100.3L364.0 100.8L370.5 104.4L377.0 103.7L383.5 103.7L390.0 104.2L396.5 103.8L403.0 103.5L409.5 100.2L416.0 96.8L422.5 94.9L429.0 89.1L435.5 86.2L442.0 84.8L448.5 82.2L455.0 77.6L461.5 75.9L468.0 76.8L474.5 77.3L481.0 75.4L487.5 78.0L494.0 78.7L500.5 79.5L507.0 81.2L513.5 82.9L520.0 84.6V180Z" fill="#b05859" />
+<path d="M0 180L0.0 116.9L6.5 119.0L13.0 119.3L19.5 117.1L26.0 112.7L32.5 112.1L39.0 108.9L45.5 103.2L52.0 101.3L58.5 99.3L65.0 97.7L71.5 95.5L78.0 92.7L84.5 91.9L91.0 93.0L97.5 90.4L104.0 92.1L110.5 91.1L117.0 94.5L123.5 94.7L130.0 93.4L136.5 93.4L143.0 94.4L149.5 94.8L156.0 91.8L162.5 91.8L169.0 92.0L175.5 90.9L182.0 93.5L188.5 93.7L195.0 96.0L201.5 96.9L208.0 99.6L214.5 101.2L221.0 105.3L227.5 108.3L234.0 111.6L240.5 112.8L247.0 117.9L253.5 116.7L260.0 118.5L266.5 120.2L273.0 117.7L279.5 117.6L286.0 113.3L292.5 111.9L299.0 109.3L305.5 106.9L312.0 105.1L318.5 103.8L325.0 104.2L331.5 103.9L338.0 100.2L344.5 102.2L351.0 101.6L357.5 101.1L364.0 99.3L370.5 99.9L377.0 98.7L383.5 97.4L390.0 96.4L396.5 93.5L403.0 91.0L409.5 88.8L416.0 89.5L422.5 85.8L429.0 87.2L435.5 84.0L442.0 86.5L448.5 87.6L455.0 90.3L461.5 92.3L468.0 96.8L474.5 99.1L481.0 100.4L487.5 105.8L494.0 108.2L500.5 109.0L507.0 112.3L513.5 113.5L520.0 111.7V180Z" fill="#744464" />
+<path d="M0 180L0.0 114.7L6.5 112.8L13.0 111.1L19.5 107.7L26.0 103.6L32.5 102.6L39.0 101.1L45.5 100.0L52.0 98.7L58.5 100.7L65.0 101.5L71.5 101.8L78.0 104.6L84.5 109.6L91.0 109.9L97.5 113.6L104.0 115.8L110.5 119.1L117.0 121.7L123.5 120.4L130.0 121.4L136.5 121.2L143.0 121.5L149.5 122.8L156.0 122.5L162.5 124.2L169.0 122.5L175.5 123.3L182.0 122.3L188.5 124.2L195.0 125.9L201.5 127.0L208.0 130.3L214.5 129.9L221.0 129.4L227.5 130.8L234.0 128.5L240.5 127.2L247.0 126.5L253.5 121.8L260.0 121.1L266.5 116.5L273.0 111.6L279.5 110.6L286.0 108.9L292.5 105.7L299.0 104.6L305.5 104.1L312.0 101.4L318.5 102.8L325.0 104.8L331.5 104.9L338.0 108.6L344.5 108.1L351.0 107.9L357.5 109.3L364.0 111.3L370.5 110.2L377.0 112.6L383.5 114.0L390.0 113.7L396.5 113.9L403.0 111.4L409.5 111.7L416.0 112.4L422.5 117.3L429.0 116.0L435.5 118.7L442.0 123.7L448.5 127.6L455.0 128.8L461.5 129.4L468.0 131.1L474.5 135.3L481.0 135.2L487.5 133.4L494.0 134.7L500.5 130.2L507.0 127.2L513.5 127.5L520.0 121.1V180Z" fill="#3e3b65" />
+</g>
+<rect x="-260" y="36" width="520" height="60" rx="0" fill="#524e82" />
+<rect x="-52" y="39" width="113" height="4" rx="2" fill="#ffbe8c" />
+<rect x="-31" y="47" width="72" height="4" rx="2" fill="#ffbe8c" />
+<rect x="-62" y="55" width="86" height="4" rx="2" fill="#ffbe8c" />
+<rect x="-20" y="63" width="54" height="4" rx="2" fill="#ffbe8c" />
+<rect x="-33" y="71" width="45" height="4" rx="2" fill="#ffbe8c" />
+<rect x="9" y="79" width="35" height="4" rx="2" fill="#ffbe8c" />
+<g transform="translate(34 -24) rotate(0) scale(1)" >
+<circle cx="0" cy="0" r="21" fill="#ffffff" />
+<circle cx="28" cy="-9" r="27" fill="#ffffff" />
+<circle cx="56" cy="1" r="20" fill="#ffffff" />
+<rect x="-8" y="0" width="68" height="21" rx="8" fill="#ffffff" />
+</g>
+</g>
+<circle cx="477" cy="40" r="22" fill="#111528" opacity=".55"/>
+<path d="M469 48l16-16m-15 0h15v15" fill="none" stroke="#ffffff" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+</g>
+<text x="30" y="248" font-size="38" font-weight="700" fill="#ffffff" letter-spacing="-0.8" text-anchor="start" >Daylight</text>
+<text x="30" y="290" font-size="25" font-weight="500" fill="#e1e4ef" letter-spacing="0" text-anchor="start" >See how the weather changes by</text>
+<text x="30" y="322" font-size="25" font-weight="500" fill="#e1e4ef" letter-spacing="0" text-anchor="start" >the hour or plan a week ahead.</text>
+<text x="30" y="375" font-size="22" font-weight="620" fill="#ffde85" letter-spacing="-0.2" text-anchor="start" >JavaScript   ·   CSS   ·   Open-Meteo</text>
+</g>
+</svg>

@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="160" height="160" role="img" aria-label="HealthRecall Logo">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#3B9EFF"/>
+      <stop offset="100%" stop-color="#0A66E6"/>
+    </linearGradient>
+    <linearGradient id="cardGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.98"/>
+      <stop offset="100%" stop-color="#F0F6FF" stop-opacity="0.94"/>
+    </linearGradient>
+    <filter id="softShadow" x="-15%" y="-15%" width="130%" height="135%">
+      <feDropShadow dx="0" dy="6" stdDeviation="7" flood-color="#042E73" flood-opacity="0.22"/>
+    </filter>
+  </defs>
+
+  <!-- App Icon Squircle -->
+  <rect x="8" y="8" width="144" height="144" rx="34" fill="url(#bgGrad)"/>
+  <rect x="8.75" y="8.75" width="142.5" height="142.5" rx="33.25" fill="none" stroke="#FFFFFF" stroke-opacity="0.22" stroke-width="1.5"/>
+
+  <!-- Layered Memory Card -->
+  <rect x="38" y="34" width="84" height="92" rx="18" fill="#FFFFFF" fill-opacity="0.22" transform="rotate(-4 80 80)"/>
+  <rect x="38" y="34" width="84" height="92" rx="18" fill="url(#cardGrad)" filter="url(#softShadow)"/>
+
+  <!-- Recall Pulse Line -->
+  <path d="M49 77 H63 L70 61 L79 93 L88 68 L94 77 H111" fill="none" stroke="#0A66E6" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- Subtle Memory Lines -->
+  <rect x="52" y="103" width="34" height="5" rx="2.5" fill="#94B8E8"/>
+  <rect x="91" y="103" width="17" height="5" rx="2.5" fill="#C7DCF7"/>
+
+  <!-- Privacy Dot -->
+  <circle cx="107" cy="48" r="5" fill="#34C759"/>
+</svg>

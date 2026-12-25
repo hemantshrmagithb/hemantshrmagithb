@@ -1,0 +1,36 @@
+name: Refresh contribution snake and city
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '17 19 * * *'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: profile-art
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    if: github.repository == 'hemantshrmagithb/hemantshrmagithb' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - name: Draw both themes from GitHub's calendar
+        env:
+          GH_TOKEN: ${{ github.token }}
+        shell: bash
+        run: gh api graphql -f query="$(python3 .github/activity.py --query)" | python3 .github/activity.py
+      - name: Publish only the four validated graphics
+        shell: bash
+        run: |
+          git add assets/{city,snake}-{light,dark}.svg
+          if ! git diff --cached --quiet; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git commit -m "Refresh contribution snake and city"
+            git push origin HEAD:main
+          fi

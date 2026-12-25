@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="534" height="424" viewBox="-7 -9 534 424" role="img">
+<title>C.O.R.E. · Spot duplicate complaints and route each case to the right department.</title>
+<defs>
+<clipPath id="bounds">
+<rect x="0" y="0" width="520" height="406" rx="27" fill="#ffffff" />
+</clipPath>
+<filter id="shadow" x="-60%" y="-60%" width="220%" height="240%">
+<feDropShadow dx="0" dy="12" stdDeviation="14" flood-color="#100d26" flood-opacity=".26"/>
+</filter>
+<linearGradient id="sky" x1="0" y1="0" x2=".85" y2="1">
+<stop offset="0.000" stop-color="#023b53"/>
+<stop offset="0.500" stop-color="#00879a"/>
+<stop offset="1.000" stop-color="#77ebc9"/>
+</linearGradient>
+<clipPath id="art">
+<rect x="0" y="0" width="520" height="192" rx="0" fill="#ffffff" />
+</clipPath>
+</defs>
+<style>text{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif}@keyframes hover{to{transform:translateY(-9px)}}
+@keyframes wink{to{opacity:.22}}
+@keyframes flow{to{stroke-dashoffset:-80}}
+@media (prefers-reduced-motion:no-preference){
+.lift{animation:hover 4s ease-in-out infinite alternate}
+.stars{animation:wink 2.3s ease-in-out infinite alternate}
+.trail{animation:flow 7s linear infinite}}</style>
+<g clip-path="url(#bounds)">
+<rect x="0" y="0" width="520" height="406" rx="0" fill="#1b1e2c" />
+<g clip-path="url(#art)">
+<rect x="0" y="0" width="520" height="192" rx="0" fill="url(#sky)" />
+<circle cx="260" cy="200" r="137" fill="none" stroke="white" opacity=".23" stroke-width="1.5"/>
+<circle cx="260" cy="200" r="169" fill="none" stroke="white" opacity=".23" stroke-width="1.5"/>
+<circle cx="260" cy="200" r="207" fill="none" stroke="white" opacity=".23" stroke-width="1.5"/>
+<circle cx="260" cy="200" r="248" fill="none" stroke="white" opacity=".23" stroke-width="1.5"/>
+<path d="M0 192L0.0 170.8L6.5 174.5L13.0 174.4L19.5 177.5L26.0 182.9L32.5 184.1L39.0 184.7L45.5 183.4L52.0 184.0L58.5 183.0L65.0 181.5L71.5 178.2L78.0 177.7L84.5 176.2L91.0 176.5L97.5 176.9L104.0 176.4L110.5 174.7L117.0 174.4L123.5 173.9L130.0 172.9L136.5 172.6L143.0 173.6L149.5 171.8L156.0 170.2L162.5 169.9L169.0 165.7L175.5 162.8L182.0 158.4L188.5 154.6L195.0 153.2L201.5 150.4L208.0 150.7L214.5 152.2L221.0 151.4L227.5 150.7L234.0 155.5L240.5 157.8L247.0 160.5L253.5 164.3L260.0 166.7L266.5 169.6L273.0 170.1L279.5 174.5L286.0 175.6L292.5 173.1L299.0 175.8L305.5 175.7L312.0 174.5L318.5 174.7L325.0 174.6L331.5 176.6L338.0 175.6L344.5 178.0L351.0 177.5L357.5 181.1L364.0 182.8L370.5 182.4L377.0 183.9L383.5 185.9L390.0 184.9L396.5 183.1L403.0 180.4L409.5 178.4L416.0 176.9L422.5 171.3L429.0 170.5L435.5 164.3L442.0 163.4L448.5 158.0L455.0 158.3L461.5 155.6L468.0 154.0L474.5 153.9L481.0 155.0L487.5 155.8L494.0 156.2L500.5 157.3L507.0 160.1L513.5 163.1L520.0 162.9V192Z" fill="#023b53"  opacity=".28"/>
+<g class="stars">
+<g transform="translate(88 47) rotate(0) scale(0.9)" >
+<path d="M0-10Q1 0 9 0Q1 1 0 10Q-1 1-9 0Q-1-1 0-10" fill="#ffffff" />
+</g>
+<g transform="translate(139 123) rotate(0) scale(0.7)" >
+<path d="M0-10Q1 0 9 0Q1 1 0 10Q-1 1-9 0Q-1-1 0-10" fill="#ffffff" />
+</g>
+<g transform="translate(386 36) rotate(0) scale(0.6)" >
+<path d="M0-10Q1 0 9 0Q1 1 0 10Q-1 1-9 0Q-1-1 0-10" fill="#ffffff" />
+</g>
+<g transform="translate(442 118) rotate(0) scale(1.0)" >
+<path d="M0-10Q1 0 9 0Q1 1 0 10Q-1 1-9 0Q-1-1 0-10" fill="#ffffff" />
+</g>
+</g>
+<g transform="translate(260 96) rotate(0) scale(1)" filter="url(#shadow)">
+<path d="M0 0L-107 0V-34" fill="none" stroke="#ffffff" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="4 6"/>
+<circle cx="-107" cy="-34" r="23" fill="#77ebc9" />
+<circle cx="-107" cy="-34" r="17" fill="#023b53" />
+<path d="M-114 -34l5 5 9-11" fill="none" stroke="#ffffff" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M0 0L110 0V-32" fill="none" stroke="#ffffff" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="4 6"/>
+<circle cx="110" cy="-32" r="23" fill="#77ebc9" />
+<circle cx="110" cy="-32" r="17" fill="#023b53" />
+<path d="M103 -32l5 5 9-11" fill="none" stroke="#ffffff" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M0 0L110 0V39" fill="none" stroke="#ffffff" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="4 6"/>
+<circle cx="110" cy="39" r="23" fill="#77ebc9" />
+<circle cx="110" cy="39" r="17" fill="#023b53" />
+<path d="M103 39l5 5 9-11" fill="none" stroke="#ffffff" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+<g transform="translate(0 2) rotate(-16) scale(1)" >
+<rect x="-46" y="-56" width="92" height="114" rx="12" fill="#48e6cd" />
+</g>
+<g transform="translate(0 0) rotate(7) scale(1)" >
+<rect x="-46" y="-56" width="92" height="114" rx="12" fill="#ffffff" />
+<rect x="-28" y="-35" width="33" height="8" rx="4" fill="#00879a" />
+<rect x="-28" y="-15" width="56" height="6" rx="3" fill="#91c7cf" />
+<rect x="-28" y="0" width="56" height="6" rx="3" fill="#91c7cf" />
+<rect x="-28" y="15" width="56" height="6" rx="3" fill="#91c7cf" />
+<rect x="-28" y="30" width="56" height="6" rx="3" fill="#91c7cf" />
+<circle cx="39" cy="39" r="25" fill="#023b53" />
+<path d="M28 39h22m-10-10 10 10-10 10" fill="none" stroke="#ffffff" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" />
+</g>
+</g>
+<circle cx="477" cy="40" r="22" fill="#111528" opacity=".55"/>
+<path d="M469 48l16-16m-15 0h15v15" fill="none" stroke="#ffffff" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+</g>
+<text x="30" y="248" font-size="38" font-weight="700" fill="#ffffff" letter-spacing="-0.8" text-anchor="start" >C.O.R.E.</text>
+<text x="30" y="290" font-size="25" font-weight="500" fill="#e1e4ef" letter-spacing="0" text-anchor="start" >Spot duplicate complaints and route</text>
+<text x="30" y="322" font-size="25" font-weight="500" fill="#e1e4ef" letter-spacing="0" text-anchor="start" >each case to the right department.</text>
+<text x="30" y="375" font-size="22" font-weight="620" fill="#77ebc9" letter-spacing="-0.2" text-anchor="start" >Java   ·   Spring Boot   ·   Qdrant</text>
+</g>
+</svg>

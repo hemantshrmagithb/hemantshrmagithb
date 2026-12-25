@@ -1,88 +1,118 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/rodrigograca31/rodrigograca31/master/matrix.svg"/>
-</p>
-<br>
-<br>
-<h1 align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=30&duration=2800&pause=1200&color=7DF9FF&center=true&vCenter=true&width=600&lines=Hey+I'm+Hemant+Sharma!+💫;Welcome+to+My+GitHub+Profile!;iOS+%26+Web+Developer"/>
-</h1>
-<br>
-
-## 🎯 **About Me:**
-
-<p align='center'>
-<img src="https://media.giphy.com/media/TEnXkcsHrP4YedChhA/giphy.gif" width="200" height="200" frameBorder="0" class="giphy-embed" allowFullScreen></img></p>
-
--  I'm a passionate student deeply involved in **iOS Development** and **AI**. I love blending logic with creativity to build innovative applications that matter.
-- 🎓 **Education**: Pursuing B.Tech in Computer Science at Parul University. Also cleared the qualifier round for Google India's **The Big Code 2026**.
--  🌱 **Communities**: Active member of the Swift Coding Club & AWS Cloud Club.
--  🔭 **Currently Worked On**:
-    - **PU Pulse**: A prototype food delivery platform built for our college with Google AI Studio and Firebase.
-- 🚀 **Goal**: Building seamless iOS and Full-Stack experiences!
-
-  
-<br>
-
-Email Me 👉 ✉️  **[hemantsharmabhardwaj123@gmail.com]** For Collaboration/Project or Anything Else.😊😊
-
-![Profile Views](https://komarev.com/ghpvc/?username=hemantshrmagithb&label=Profile%20views&color=0D47A1&style=flat)
-
-## 🌐 Socials:
-[![Linkedln](https://skillicons.dev/icons?i=linkedin)](https://www.linkedin.com/in/sharma-hemant-k-854710376/)   [![Twitter](https://skillicons.dev/icons?i=twitter)](https://x.com/hemantbhardwajj)
- [![Instagram](https://skillicons.dev/icons?i=instagram)](https://www.instagram.com/hemantbhardwajjj)
-
-
-# 💻 Tech Stack:
-
-![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![Swift](https://img.shields.io/badge/swift-F54A2A?style=for-the-badge&logo=swift&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white)  ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white) ![Netlify](https://img.shields.io/badge/netlify-%23000000.svg?style=for-the-badge&logo=netlify&logoColor=#00C7B7) ![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=Cloudflare&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![Firebase](https://img.shields.io/badge/firebase-a08021?style=for-the-badge&logo=firebase&logoColor=ffcd34) ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white)
-
-# 📊 GitHub Stats:
-<img src="https://media.giphy.com/media/K5kfQExKk731K/giphy.gif" width="300px" height="400" align="right" alt=""> 
-<img width=300 align="" src="https://github-readme-stats-salesp07.vercel.app/api/top-langs/?username=hemantshrmagithb&hide=HTML&langs_count=8&layout=compact&theme=react&border_radius=10&size_weight=0.5&count_weight=0.5&exclude_repo=github-readme-stats" alt="top langs" />
-
-
-
-![](https://nirzak-streak-stats.vercel.app/?user=hemantshrmagithb&theme=dark&hide_border=false)<br/>
-
-
-
-
-
-## 🏆 GitHub Trophies
-
-![](https://github-profile-trophy.vercel.app/?username=hemantshrmagithb&theme=juicyfresh&no-frame=false&no-bg=true&margin-w=4)
-
-### ✍️ Random Dev Quote
-
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=dark)
-
-----
-
-### 🔝 **Top Contributed Repo**
-## 📊 GitHub Activity
-
-<p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=hemantshrmagithb&theme=github_dark" />
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=hemantshrmagithb&theme=github_dark" />
+<picture>
+  <source media="(max-width: 680px)" srcset="assets/hero-mobile.svg">
+  <img src="assets/hero.svg" width="100%" alt="Hemant Kumar Sharma · iOS developer and Swift Coding Club lead at Parul University">
+</picture>
 </p>
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=hemantshrmagithb&theme=github-dark" />
+  <a href="https://github.com/hemantshrmagithb"><img src="assets/links/github.svg" width="134" alt="GitHub"></a>
+  <a href="https://www.linkedin.com/in/hemant-s-854710376"><img src="assets/links/linkedin.svg" width="148" alt="LinkedIn"></a>
 </p>
 
----
+<p align="center">
+  I’m <strong>Hemant Kumar Sharma</strong>, a second-year B.Tech student in Computer Science and Engineering (Core) at <strong>Parul University</strong> in Vadodara, Gujarat, India.
+</p>
 
+<p align="center">
+  I build iOS apps with <strong>Swift and SwiftUI</strong> and lead the <strong>Swift Coding Club</strong> on campus.<br>
+  At hackathons, I also work on web apps and explore AI and cloud services.
+</p>
 
-### 🐍 *Snake Animation*  
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=hemantshrmagithb&amp;label=Profile%20views&amp;color=c34720&amp;style=flat" alt="Profile views">
+</p>
 
-![Snake Animation](https://github.com/tubakhxn/tubakhxn/blob/output/github-contribution-grid-snake.svg)
+## Featured app · HealthRecall
 
-<img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="100%">
+<p align="center">
+<picture>
+  <source media="(max-width: 680px)" srcset="assets/healthrecall-mobile.svg">
+  <img src="assets/healthrecall.svg" width="100%" alt="HealthRecall, a private SwiftUI journal. An illustrated iPhone shows a weekly reflection, sleep and energy notes, and Doctor Recall Mode.">
+</picture>
+</p>
 
-<h3 align="center">
-  <img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/colored.png">
-</h3>
+**“When did that start?”** I built HealthRecall to make that question easier to answer at a doctor’s visit. A quick daily entry captures symptoms, sleep, energy, and details you might otherwise forget.
 
-----
+**Weekly reflection** brings those notes together. **Doctor Recall Mode** groups the details for your appointment. The app works offline and keeps your entries on your iPhone.
 
-### Thanks for visiting my profile ! 🌟
+<p align="center">
+  <a href="https://github.com/hemantshrmagithb/HealthRecall"><img src="assets/links/source.svg" width="152" alt="HealthRecall source code"></a>
+  <a href="DEMO.md"><img src="assets/links/demo.svg" width="170" alt="View the four-screen HealthRecall demo"></a>
+</p>
+
+## More projects
+
+<p align="center">
+  <a href="https://github.com/hemantshrmagithb/BLINKZO"><img src="assets/cards/blinkzo.svg" width="372" alt="BlinkZo · Menu planning, pantry checks and bill splitting in SwiftUI"></a>
+  <a href="https://github.com/hemantshrmagithb/VoteHelperAI"><img src="assets/cards/vote.svg" width="372" alt="VoteHelper AI · Voter registration and election questions with React and Gemini"></a>
+  <a href="https://github.com/hemantshrmagithb/CORE-Centralised-Online-Redressal-Engine"><img src="assets/cards/core.svg" width="372" alt="C.O.R.E. · Complaint routing and duplicate detection with Spring Boot and Qdrant"></a>
+  <a href="https://github.com/hemantshrmagithb/pu-pulse-"><img src="assets/cards/pulse.svg" width="372" alt="PU Pulse · Campus food ordering with React, TypeScript and Firebase"></a>
+  <a href="https://github.com/hemantshrmagithb/ai-virtual-mouse-hand-tracker"><img src="assets/cards/mouse.svg" width="372" alt="AI Virtual Mouse Hand Tracker · Webcam gesture control with Python, OpenCV and MediaPipe"></a>
+  <a href="https://github.com/hemantshrmagithb/Weather-Project"><img src="assets/cards/daylight.svg" width="372" alt="Daylight · Hourly and seven-day forecasts with JavaScript and Open-Meteo"></a>
+</p>
+
+## My 2026 journey
+
+<p align="center">
+<picture>
+  <source media="(max-width: 680px) and (prefers-color-scheme: dark)" srcset="assets/year-mobile-dark.svg">
+  <source media="(max-width: 680px)" srcset="assets/year-mobile-light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/year-dark.svg">
+  <img src="assets/year-light.svg" width="100%" alt="March · Swift Student Challenge participant with HealthRecall. April · AWS Academy Cloud Foundations. July · SwiftDidLoad Hackathon in New Delhi. September · Red Hat System Administration I. Also in 2026 · Odoo Hackathon, Google Big Code Top 15,000 and Red Hat System Administration II.">
+</picture>
+</p>
+
+## Recognition and certifications
+
+<p align="center">
+<picture>
+  <source media="(max-width: 680px) and (prefers-color-scheme: dark)" srcset="assets/recognition-mobile-dark.svg">
+  <source media="(max-width: 680px)" srcset="assets/recognition-mobile-light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/recognition-dark.svg">
+  <img src="assets/recognition-light.svg" width="100%" alt="Top 15,000 in Google Big Code 2026">
+</picture>
+</p>
+
+<details>
+<summary><strong>Certifications and coursework</strong></summary>
+
+- Red Hat System Administration I (RH124)
+- Red Hat System Administration II (RH134)
+- AWS Academy Graduate – Cloud Foundations
+- Oracle Certified AI Foundations Associate
+- Cisco C++ Essentials 1
+- Certiport IT Specialist – JavaScript
+- Certiport IT Specialist – HTML and CSS
+- Claude Code in Action
+
+</details>
+
+## My toolkit
+
+<p align="center">
+<picture>
+  <source media="(max-width: 680px) and (prefers-color-scheme: dark)" srcset="assets/stack-mobile-dark.svg">
+  <source media="(max-width: 680px)" srcset="assets/stack-mobile-light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg">
+  <img src="assets/stack-light.svg" width="100%" alt="Languages · Swift, C, C++, Java, Python and JavaScript. Development · SwiftUI, HTML, CSS, React and Tailwind CSS. Tools and cloud · Xcode, VS Code, Git, GitHub, Firebase, AWS, Google Cloud, Linux and Gemini API.">
+</picture>
+</p>
+
+## A year on GitHub
+
+Each block represents a day. Taller buildings mark days with more [contributions](https://github.com/hemantshrmagithb?tab=overview). The snake follows the same calendar, one week at a time.
+
+<p align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/city-dark.svg">
+  <img src="assets/city-light.svg" width="100%" alt="Isometric contribution city for the past year, with a taller building for each busier day">
+</picture>
+</p>
+
+<p align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/snake-dark.svg">
+  <img src="assets/snake-light.svg" width="100%" alt="A snake traces active days across my GitHub contribution calendar">
+</picture>
+</p>

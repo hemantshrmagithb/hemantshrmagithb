@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="534" height="424" viewBox="-7 -9 534 424" role="img">
+<title>VoteHelper AI · Ask about voter registration and get help with election procedures.</title>
+<defs>
+<clipPath id="bounds">
+<rect x="0" y="0" width="520" height="406" rx="27" fill="#ffffff" />
+</clipPath>
+<filter id="shadow" x="-60%" y="-60%" width="220%" height="240%">
+<feDropShadow dx="0" dy="12" stdDeviation="14" flood-color="#100d26" flood-opacity=".26"/>
+</filter>
+<linearGradient id="sky" x1="0" y1="0" x2=".85" y2="1">
+<stop offset="0.000" stop-color="#2c2866"/>
+<stop offset="0.500" stop-color="#7a65ee"/>
+<stop offset="1.000" stop-color="#ecabfb"/>
+</linearGradient>
+<clipPath id="art">
+<rect x="0" y="0" width="520" height="192" rx="0" fill="#ffffff" />
+</clipPath>
+</defs>
+<style>text{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif}@keyframes hover{to{transform:translateY(-9px)}}
+@keyframes wink{to{opacity:.22}}
+@keyframes flow{to{stroke-dashoffset:-80}}
+@media (prefers-reduced-motion:no-preference){
+.lift{animation:hover 4s ease-in-out infinite alternate}
+.stars{animation:wink 2.3s ease-in-out infinite alternate}
+.trail{animation:flow 7s linear infinite}}</style>
+<g clip-path="url(#bounds)">
+<rect x="0" y="0" width="520" height="406" rx="0" fill="#1b1e2c" />
+<g clip-path="url(#art)">
+<rect x="0" y="0" width="520" height="192" rx="0" fill="url(#sky)" />
+<circle cx="260" cy="200" r="137" fill="none" stroke="white" opacity=".23" stroke-width="1.5"/>
+<circle cx="260" cy="200" r="169" fill="none" stroke="white" opacity=".23" stroke-width="1.5"/>
+<circle cx="260" cy="200" r="207" fill="none" stroke="white" opacity=".23" stroke-width="1.5"/>
+<circle cx="260" cy="200" r="248" fill="none" stroke="white" opacity=".23" stroke-width="1.5"/>
+<path d="M0 192L0.0 167.5L6.5 174.1L13.0 177.2L19.5 178.2L26.0 181.5L32.5 183.0L39.0 184.7L45.5 185.3L52.0 182.0L58.5 180.7L65.0 182.5L71.5 179.3L78.0 179.1L84.5 174.7L91.0 175.4L97.5 175.8L104.0 173.5L110.5 176.3L117.0 176.3L123.5 172.9L130.0 172.9L136.5 174.7L143.0 175.5L149.5 172.0L156.0 169.5L162.5 168.0L169.0 163.7L175.5 161.4L182.0 159.2L188.5 156.5L195.0 152.8L201.5 150.8L208.0 149.5L214.5 150.0L221.0 149.8L227.5 150.0L234.0 155.3L240.5 156.8L247.0 160.1L253.5 161.4L260.0 167.6L266.5 169.8L273.0 169.2L279.5 171.9L286.0 174.7L292.5 175.4L299.0 176.5L305.5 174.5L312.0 176.0L318.5 175.2L325.0 173.8L331.5 175.3L338.0 177.2L344.5 178.1L351.0 178.1L357.5 180.0L364.0 179.3L370.5 181.6L377.0 184.8L383.5 183.8L390.0 182.7L396.5 183.4L403.0 182.3L409.5 179.8L416.0 175.6L422.5 172.4L429.0 168.9L435.5 166.3L442.0 161.9L448.5 158.4L455.0 156.4L461.5 152.9L468.0 152.1L474.5 154.7L481.0 156.4L487.5 155.9L494.0 156.5L500.5 157.2L507.0 160.0L513.5 163.3L520.0 163.5V192Z" fill="#2c2866"  opacity=".28"/>
+<g class="stars">
+<g transform="translate(88 47) rotate(0) scale(0.9)" >
+<path d="M0-10Q1 0 9 0Q1 1 0 10Q-1 1-9 0Q-1-1 0-10" fill="#ffffff" />
+</g>
+<g transform="translate(139 123) rotate(0) scale(0.7)" >
+<path d="M0-10Q1 0 9 0Q1 1 0 10Q-1 1-9 0Q-1-1 0-10" fill="#ffffff" />
+</g>
+<g transform="translate(386 36) rotate(0) scale(0.6)" >
+<path d="M0-10Q1 0 9 0Q1 1 0 10Q-1 1-9 0Q-1-1 0-10" fill="#ffffff" />
+</g>
+<g transform="translate(442 118) rotate(0) scale(1.0)" >
+<path d="M0-10Q1 0 9 0Q1 1 0 10Q-1 1-9 0Q-1-1 0-10" fill="#ffffff" />
+</g>
+</g>
+<g transform="translate(260 96) rotate(0) scale(1)" filter="url(#shadow)">
+<g transform="translate(0 -7) rotate(-12) scale(1)" >
+<rect x="-50" y="-62" width="100" height="92" rx="8" fill="#ffffff" />
+<rect x="-33" y="-47" width="66" height="7" rx="3" fill="#ceccff" />
+<circle cx="0" cy="-13" r="20" fill="#7a65ee" />
+<path d="M-10-14l7 7 14-15" fill="none" stroke="#ffffff" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" />
+</g>
+<path d="M-80 10L-64-9H64L80 10Z" fill="#d6d0fd" />
+<rect x="-80" y="10" width="160" height="58" rx="6" fill="#ffffff" />
+<rect x="-55" y="0" width="110" height="6" rx="3" fill="#2c2866" />
+<g transform="translate(0 40) rotate(0) scale(2.1)" >
+<path d="M0-10Q1 0 9 0Q1 1 0 10Q-1 1-9 0Q-1-1 0-10" fill="#7a65ee" />
+</g>
+<g transform="translate(62 -61) rotate(6) scale(1)" >
+<rect x="0" y="0" width="66" height="41" rx="14" fill="#ecabfb" />
+<path d="M8 39L3 51 26 37" fill="#ecabfb" />
+<circle cx="19" cy="21" r="4" fill="#2c2866" />
+<circle cx="33" cy="21" r="4" fill="#2c2866" />
+<circle cx="47" cy="21" r="4" fill="#2c2866" />
+</g>
+</g>
+<circle cx="477" cy="40" r="22" fill="#111528" opacity=".55"/>
+<path d="M469 48l16-16m-15 0h15v15" fill="none" stroke="#ffffff" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+</g>
+<text x="30" y="248" font-size="38" font-weight="700" fill="#ffffff" letter-spacing="-0.8" text-anchor="start" >VoteHelper AI</text>
+<text x="30" y="290" font-size="25" font-weight="500" fill="#e1e4ef" letter-spacing="0" text-anchor="start" >Ask about voter registration and</text>
+<text x="30" y="322" font-size="25" font-weight="500" fill="#e1e4ef" letter-spacing="0" text-anchor="start" >get help with election procedures.</text>
+<text x="30" y="375" font-size="22" font-weight="620" fill="#ecabfb" letter-spacing="-0.2" text-anchor="start" >React   ·   JavaScript   ·   Gemini</text>
+</g>
+</svg>
