@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 410" role="img">
-<title>2025-12-21 – 2026-12-26 · 285 contributions in 12 months · 85 active days · 17 day longest streak · 20 on my best day</title>
+<title>2025-12-21 – 2026-12-26 · 290 contributions in 12 months · 87 active days · 17 day longest streak · 20 on my best day</title>
 <style>
 text {font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;fill:#f5f5f7}
 .label {fill:#a5a7ae}
@@ -178,13 +178,11 @@ text {font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,A
 </g>
 <g transform="translate(524.4 300)" fill="#6b3226">
 <g class="tower" style="animation-delay:0.81s">
-<path d="M0 0v-63.4h11.1V0Z M11.1 0v-63.4l4.5-8v63.4Z"/><path d="M0 0v-63.4h11.1V0Z" fill="black" opacity="0.28"/><path d="M11.1 0v-63.4l4.5-8v63.4Z" fill="black" opacity="0.55"/>
-<path d="M2.5 -54.4h6.1" stroke="white" stroke-opacity=".45" stroke-width="3" stroke-dasharray="2.4 2"/>
-<path d="M2.5 -43.4h6.1" stroke="white" stroke-opacity=".45" stroke-width="3" stroke-dasharray="2.4 2"/>
-<path d="M2.5 -32.4h6.1" stroke="white" stroke-opacity=".45" stroke-width="3" stroke-dasharray="2.4 2"/>
-<path d="M2.5 -21.4h6.1" stroke="white" stroke-opacity=".45" stroke-width="3" stroke-dasharray="2.4 2"/>
-<path d="M2.5 -10.4h6.1" stroke="white" stroke-opacity=".45" stroke-width="3" stroke-dasharray="2.4 2"/>
-<path d="M0 -63.4l4.5-8h11.1l-4.5 8Z"/>
+<path d="M0 0v-49.5h11.1V0Z M11.1 0v-49.5l4.5-8v49.5Z"/><path d="M0 0v-49.5h11.1V0Z" fill="black" opacity="0.28"/><path d="M11.1 0v-49.5l4.5-8v49.5Z" fill="black" opacity="0.55"/>
+<path d="M2.5 -40.5h6.1" stroke="white" stroke-opacity=".45" stroke-width="3" stroke-dasharray="2.4 2"/>
+<path d="M2.5 -29.5h6.1" stroke="white" stroke-opacity=".45" stroke-width="3" stroke-dasharray="2.4 2"/>
+<path d="M2.5 -18.5h6.1" stroke="white" stroke-opacity=".45" stroke-width="3" stroke-dasharray="2.4 2"/>
+<path d="M0 -49.5l4.5-8h11.1l-4.5 8Z"/>
 </g></g>
 <g transform="translate(541.1 300)" fill="#262930">
 <path d="M0 0.0l4.5-8h11.1l-4.5 8Z"/>
@@ -269,24 +267,8 @@ text {font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,A
 <g transform="translate(909.7 300)" fill="#262930">
 <path d="M0 0.0l4.5-8h11.1l-4.5 8Z"/>
 </g>
-<g transform="translate(926.5 300)" fill="#6b3226">
+<g transform="translate(926.5 300)" fill="#a8432c">
 <g class="tower" style="animation-delay:1.53s">
-<path d="M0 0v-63.4h11.1V0Z M11.1 0v-63.4l4.5-8v63.4Z"/><path d="M0 0v-63.4h11.1V0Z" fill="black" opacity="0.28"/><path d="M11.1 0v-63.4l4.5-8v63.4Z" fill="black" opacity="0.55"/>
-<path d="M2.5 -54.4h6.1" stroke="white" stroke-opacity=".45" stroke-width="3" stroke-dasharray="2.4 2"/>
-<path d="M2.5 -43.4h6.1" stroke="white" stroke-opacity=".45" stroke-width="3" stroke-dasharray="2.4 2"/>
-<path d="M2.5 -32.4h6.1" stroke="white" stroke-opacity=".45" stroke-width="3" stroke-dasharray="2.4 2"/>
-<path d="M2.5 -21.4h6.1" stroke="white" stroke-opacity=".45" stroke-width="3" stroke-dasharray="2.4 2"/>
-<path d="M2.5 -10.4h6.1" stroke="white" stroke-opacity=".45" stroke-width="3" stroke-dasharray="2.4 2"/>
-<path d="M0 -63.4l4.5-8h11.1l-4.5 8Z"/>
-</g></g>
-<g transform="translate(943.2 300)" fill="#262930">
-<path d="M0 0.0l4.5-8h11.1l-4.5 8Z"/>
-</g>
-<g transform="translate(67.0 312)" fill="#262930">
-<path d="M0 0.0l4.5-8h11.1l-4.5 8Z"/>
-</g>
-<g transform="translate(83.8 312)" fill="#a8432c">
-<g class="tower" style="animation-delay:0.07s">
 <path d="M0 0v-74.1h11.1V0Z M11.1 0v-74.1l4.5-8v74.1Z"/><path d="M0 0v-74.1h11.1V0Z" fill="black" opacity="0.28"/><path d="M11.1 0v-74.1l4.5-8v74.1Z" fill="black" opacity="0.55"/>
 <path d="M2.5 -65.1h6.1" stroke="white" stroke-opacity=".45" stroke-width="3" stroke-dasharray="2.4 2"/>
 <path d="M2.5 -54.1h6.1" stroke="white" stroke-opacity=".45" stroke-width="3" stroke-dasharray="2.4 2"/>
@@ -295,6 +277,27 @@ text {font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,A
 <path d="M2.5 -21.1h6.1" stroke="white" stroke-opacity=".45" stroke-width="3" stroke-dasharray="2.4 2"/>
 <path d="M2.5 -10.1h6.1" stroke="white" stroke-opacity=".45" stroke-width="3" stroke-dasharray="2.4 2"/>
 <path d="M0 -74.1l4.5-8h11.1l-4.5 8Z"/>
+</g></g>
+<g transform="translate(943.2 300)" fill="#6b3226">
+<g class="tower" style="animation-delay:1.56s">
+<path d="M0 0v-49.5h11.1V0Z M11.1 0v-49.5l4.5-8v49.5Z"/><path d="M0 0v-49.5h11.1V0Z" fill="black" opacity="0.28"/><path d="M11.1 0v-49.5l4.5-8v49.5Z" fill="black" opacity="0.55"/>
+<path d="M2.5 -40.5h6.1" stroke="white" stroke-opacity=".45" stroke-width="3" stroke-dasharray="2.4 2"/>
+<path d="M2.5 -29.5h6.1" stroke="white" stroke-opacity=".45" stroke-width="3" stroke-dasharray="2.4 2"/>
+<path d="M2.5 -18.5h6.1" stroke="white" stroke-opacity=".45" stroke-width="3" stroke-dasharray="2.4 2"/>
+<path d="M0 -49.5l4.5-8h11.1l-4.5 8Z"/>
+</g></g>
+<g transform="translate(67.0 312)" fill="#262930">
+<path d="M0 0.0l4.5-8h11.1l-4.5 8Z"/>
+</g>
+<g transform="translate(83.8 312)" fill="#6b3226">
+<g class="tower" style="animation-delay:0.07s">
+<path d="M0 0v-63.4h11.1V0Z M11.1 0v-63.4l4.5-8v63.4Z"/><path d="M0 0v-63.4h11.1V0Z" fill="black" opacity="0.28"/><path d="M11.1 0v-63.4l4.5-8v63.4Z" fill="black" opacity="0.55"/>
+<path d="M2.5 -54.4h6.1" stroke="white" stroke-opacity=".45" stroke-width="3" stroke-dasharray="2.4 2"/>
+<path d="M2.5 -43.4h6.1" stroke="white" stroke-opacity=".45" stroke-width="3" stroke-dasharray="2.4 2"/>
+<path d="M2.5 -32.4h6.1" stroke="white" stroke-opacity=".45" stroke-width="3" stroke-dasharray="2.4 2"/>
+<path d="M2.5 -21.4h6.1" stroke="white" stroke-opacity=".45" stroke-width="3" stroke-dasharray="2.4 2"/>
+<path d="M2.5 -10.4h6.1" stroke="white" stroke-opacity=".45" stroke-width="3" stroke-dasharray="2.4 2"/>
+<path d="M0 -63.4l4.5-8h11.1l-4.5 8Z"/>
 </g></g>
 <g transform="translate(100.5 312)" fill="#a8432c">
 <g class="tower" style="animation-delay:0.10s">
@@ -514,40 +517,40 @@ text {font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,A
 </g></g>
 <g transform="translate(921.5 312)" fill="#a8432c">
 <g class="tower" style="animation-delay:1.57s">
-<path d="M0 0v-91.0h11.1V0Z M11.1 0v-91.0l4.5-8v91.0Z"/><path d="M0 0v-91.0h11.1V0Z" fill="black" opacity="0.28"/><path d="M11.1 0v-91.0l4.5-8v91.0Z" fill="black" opacity="0.55"/>
-<path d="M2.5 -82.0h6.1" stroke="white" stroke-opacity=".45" stroke-width="3" stroke-dasharray="2.4 2"/>
-<path d="M2.5 -71.0h6.1" stroke="white" stroke-opacity=".45" stroke-width="3" stroke-dasharray="2.4 2"/>
-<path d="M2.5 -60.0h6.1" stroke="white" stroke-opacity=".45" stroke-width="3" stroke-dasharray="2.4 2"/>
-<path d="M2.5 -49.0h6.1" stroke="white" stroke-opacity=".45" stroke-width="3" stroke-dasharray="2.4 2"/>
-<path d="M2.5 -38.0h6.1" stroke="white" stroke-opacity=".45" stroke-width="3" stroke-dasharray="2.4 2"/>
-<path d="M2.5 -27.0h6.1" stroke="white" stroke-opacity=".45" stroke-width="3" stroke-dasharray="2.4 2"/>
-<path d="M2.5 -16.0h6.1" stroke="white" stroke-opacity=".45" stroke-width="3" stroke-dasharray="2.4 2"/>
-<path d="M0 -91.0l4.5-8h11.1l-4.5 8Z"/>
+<path d="M0 0v-83.1h11.1V0Z M11.1 0v-83.1l4.5-8v83.1Z"/><path d="M0 0v-83.1h11.1V0Z" fill="black" opacity="0.28"/><path d="M11.1 0v-83.1l4.5-8v83.1Z" fill="black" opacity="0.55"/>
+<path d="M2.5 -74.1h6.1" stroke="white" stroke-opacity=".45" stroke-width="3" stroke-dasharray="2.4 2"/>
+<path d="M2.5 -63.1h6.1" stroke="white" stroke-opacity=".45" stroke-width="3" stroke-dasharray="2.4 2"/>
+<path d="M2.5 -52.1h6.1" stroke="white" stroke-opacity=".45" stroke-width="3" stroke-dasharray="2.4 2"/>
+<path d="M2.5 -41.1h6.1" stroke="white" stroke-opacity=".45" stroke-width="3" stroke-dasharray="2.4 2"/>
+<path d="M2.5 -30.1h6.1" stroke="white" stroke-opacity=".45" stroke-width="3" stroke-dasharray="2.4 2"/>
+<path d="M2.5 -19.1h6.1" stroke="white" stroke-opacity=".45" stroke-width="3" stroke-dasharray="2.4 2"/>
+<path d="M2.5 -8.1h6.1" stroke="white" stroke-opacity=".45" stroke-width="3" stroke-dasharray="2.4 2"/>
+<path d="M0 -83.1l4.5-8h11.1l-4.5 8Z"/>
 </g></g>
-<g transform="translate(938.2 312)" fill="#a8432c">
+<g transform="translate(938.2 312)" fill="#6b3226">
 <g class="tower" style="animation-delay:1.60s">
-<path d="M0 0v-74.1h11.1V0Z M11.1 0v-74.1l4.5-8v74.1Z"/><path d="M0 0v-74.1h11.1V0Z" fill="black" opacity="0.28"/><path d="M11.1 0v-74.1l4.5-8v74.1Z" fill="black" opacity="0.55"/>
-<path d="M2.5 -65.1h6.1" stroke="white" stroke-opacity=".45" stroke-width="3" stroke-dasharray="2.4 2"/>
-<path d="M2.5 -54.1h6.1" stroke="white" stroke-opacity=".45" stroke-width="3" stroke-dasharray="2.4 2"/>
-<path d="M2.5 -43.1h6.1" stroke="white" stroke-opacity=".45" stroke-width="3" stroke-dasharray="2.4 2"/>
-<path d="M2.5 -32.1h6.1" stroke="white" stroke-opacity=".45" stroke-width="3" stroke-dasharray="2.4 2"/>
-<path d="M2.5 -21.1h6.1" stroke="white" stroke-opacity=".45" stroke-width="3" stroke-dasharray="2.4 2"/>
-<path d="M2.5 -10.1h6.1" stroke="white" stroke-opacity=".45" stroke-width="3" stroke-dasharray="2.4 2"/>
-<path d="M0 -74.1l4.5-8h11.1l-4.5 8Z"/>
+<path d="M0 0v-63.4h11.1V0Z M11.1 0v-63.4l4.5-8v63.4Z"/><path d="M0 0v-63.4h11.1V0Z" fill="black" opacity="0.28"/><path d="M11.1 0v-63.4l4.5-8v63.4Z" fill="black" opacity="0.55"/>
+<path d="M2.5 -54.4h6.1" stroke="white" stroke-opacity=".45" stroke-width="3" stroke-dasharray="2.4 2"/>
+<path d="M2.5 -43.4h6.1" stroke="white" stroke-opacity=".45" stroke-width="3" stroke-dasharray="2.4 2"/>
+<path d="M2.5 -32.4h6.1" stroke="white" stroke-opacity=".45" stroke-width="3" stroke-dasharray="2.4 2"/>
+<path d="M2.5 -21.4h6.1" stroke="white" stroke-opacity=".45" stroke-width="3" stroke-dasharray="2.4 2"/>
+<path d="M2.5 -10.4h6.1" stroke="white" stroke-opacity=".45" stroke-width="3" stroke-dasharray="2.4 2"/>
+<path d="M0 -63.4l4.5-8h11.1l-4.5 8Z"/>
 </g></g>
 <g transform="translate(62.0 324)" fill="#262930">
 <path d="M0 0.0l4.5-8h11.1l-4.5 8Z"/>
 </g>
 <g transform="translate(78.8 324)" fill="#a8432c">
 <g class="tower" style="animation-delay:0.11s">
-<path d="M0 0v-74.1h11.1V0Z M11.1 0v-74.1l4.5-8v74.1Z"/><path d="M0 0v-74.1h11.1V0Z" fill="black" opacity="0.28"/><path d="M11.1 0v-74.1l4.5-8v74.1Z" fill="black" opacity="0.55"/>
-<path d="M2.5 -65.1h6.1" stroke="white" stroke-opacity=".45" stroke-width="3" stroke-dasharray="2.4 2"/>
-<path d="M2.5 -54.1h6.1" stroke="white" stroke-opacity=".45" stroke-width="3" stroke-dasharray="2.4 2"/>
-<path d="M2.5 -43.1h6.1" stroke="white" stroke-opacity=".45" stroke-width="3" stroke-dasharray="2.4 2"/>
-<path d="M2.5 -32.1h6.1" stroke="white" stroke-opacity=".45" stroke-width="3" stroke-dasharray="2.4 2"/>
-<path d="M2.5 -21.1h6.1" stroke="white" stroke-opacity=".45" stroke-width="3" stroke-dasharray="2.4 2"/>
-<path d="M2.5 -10.1h6.1" stroke="white" stroke-opacity=".45" stroke-width="3" stroke-dasharray="2.4 2"/>
-<path d="M0 -74.1l4.5-8h11.1l-4.5 8Z"/>
+<path d="M0 0v-83.1h11.1V0Z M11.1 0v-83.1l4.5-8v83.1Z"/><path d="M0 0v-83.1h11.1V0Z" fill="black" opacity="0.28"/><path d="M11.1 0v-83.1l4.5-8v83.1Z" fill="black" opacity="0.55"/>
+<path d="M2.5 -74.1h6.1" stroke="white" stroke-opacity=".45" stroke-width="3" stroke-dasharray="2.4 2"/>
+<path d="M2.5 -63.1h6.1" stroke="white" stroke-opacity=".45" stroke-width="3" stroke-dasharray="2.4 2"/>
+<path d="M2.5 -52.1h6.1" stroke="white" stroke-opacity=".45" stroke-width="3" stroke-dasharray="2.4 2"/>
+<path d="M2.5 -41.1h6.1" stroke="white" stroke-opacity=".45" stroke-width="3" stroke-dasharray="2.4 2"/>
+<path d="M2.5 -30.1h6.1" stroke="white" stroke-opacity=".45" stroke-width="3" stroke-dasharray="2.4 2"/>
+<path d="M2.5 -19.1h6.1" stroke="white" stroke-opacity=".45" stroke-width="3" stroke-dasharray="2.4 2"/>
+<path d="M2.5 -8.1h6.1" stroke="white" stroke-opacity=".45" stroke-width="3" stroke-dasharray="2.4 2"/>
+<path d="M0 -83.1l4.5-8h11.1l-4.5 8Z"/>
 </g></g>
 <g transform="translate(95.5 324)" fill="#6b3226">
 <g class="tower" style="animation-delay:0.14s">
@@ -767,18 +770,17 @@ text {font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,A
 <g transform="translate(57.0 336)" fill="#262930">
 <path d="M0 0.0l4.5-8h11.1l-4.5 8Z"/>
 </g>
-<g transform="translate(73.8 336)" fill="#e0593a">
+<g transform="translate(73.8 336)" fill="#a8432c">
 <g class="tower" style="animation-delay:0.15s">
-<path d="M0 0v-98.2h11.1V0Z M11.1 0v-98.2l4.5-8v98.2Z"/><path d="M0 0v-98.2h11.1V0Z" fill="black" opacity="0.28"/><path d="M11.1 0v-98.2l4.5-8v98.2Z" fill="black" opacity="0.55"/>
-<path d="M2.5 -89.2h6.1" stroke="white" stroke-opacity=".45" stroke-width="3" stroke-dasharray="2.4 2"/>
-<path d="M2.5 -78.2h6.1" stroke="white" stroke-opacity=".45" stroke-width="3" stroke-dasharray="2.4 2"/>
-<path d="M2.5 -67.2h6.1" stroke="white" stroke-opacity=".45" stroke-width="3" stroke-dasharray="2.4 2"/>
-<path d="M2.5 -56.2h6.1" stroke="white" stroke-opacity=".45" stroke-width="3" stroke-dasharray="2.4 2"/>
-<path d="M2.5 -45.2h6.1" stroke="white" stroke-opacity=".45" stroke-width="3" stroke-dasharray="2.4 2"/>
-<path d="M2.5 -34.2h6.1" stroke="white" stroke-opacity=".45" stroke-width="3" stroke-dasharray="2.4 2"/>
-<path d="M2.5 -23.2h6.1" stroke="white" stroke-opacity=".45" stroke-width="3" stroke-dasharray="2.4 2"/>
-<path d="M2.5 -12.2h6.1" stroke="white" stroke-opacity=".45" stroke-width="3" stroke-dasharray="2.4 2"/>
-<path d="M0 -98.2l4.5-8h11.1l-4.5 8Z"/>
+<path d="M0 0v-91.0h11.1V0Z M11.1 0v-91.0l4.5-8v91.0Z"/><path d="M0 0v-91.0h11.1V0Z" fill="black" opacity="0.28"/><path d="M11.1 0v-91.0l4.5-8v91.0Z" fill="black" opacity="0.55"/>
+<path d="M2.5 -82.0h6.1" stroke="white" stroke-opacity=".45" stroke-width="3" stroke-dasharray="2.4 2"/>
+<path d="M2.5 -71.0h6.1" stroke="white" stroke-opacity=".45" stroke-width="3" stroke-dasharray="2.4 2"/>
+<path d="M2.5 -60.0h6.1" stroke="white" stroke-opacity=".45" stroke-width="3" stroke-dasharray="2.4 2"/>
+<path d="M2.5 -49.0h6.1" stroke="white" stroke-opacity=".45" stroke-width="3" stroke-dasharray="2.4 2"/>
+<path d="M2.5 -38.0h6.1" stroke="white" stroke-opacity=".45" stroke-width="3" stroke-dasharray="2.4 2"/>
+<path d="M2.5 -27.0h6.1" stroke="white" stroke-opacity=".45" stroke-width="3" stroke-dasharray="2.4 2"/>
+<path d="M2.5 -16.0h6.1" stroke="white" stroke-opacity=".45" stroke-width="3" stroke-dasharray="2.4 2"/>
+<path d="M0 -91.0l4.5-8h11.1l-4.5 8Z"/>
 </g></g>
 <g transform="translate(90.5 336)" fill="#a8432c">
 <g class="tower" style="animation-delay:0.18s">
@@ -1018,16 +1020,16 @@ text {font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,A
 </g></g>
 <g transform="translate(68.8 348)" fill="#e0593a">
 <g class="tower" style="animation-delay:0.19s">
-<path d="M0 0v-98.2h11.1V0Z M11.1 0v-98.2l4.5-8v98.2Z"/><path d="M0 0v-98.2h11.1V0Z" fill="black" opacity="0.28"/><path d="M11.1 0v-98.2l4.5-8v98.2Z" fill="black" opacity="0.55"/>
-<path d="M2.5 -89.2h6.1" stroke="white" stroke-opacity=".45" stroke-width="3" stroke-dasharray="2.4 2"/>
-<path d="M2.5 -78.2h6.1" stroke="white" stroke-opacity=".45" stroke-width="3" stroke-dasharray="2.4 2"/>
-<path d="M2.5 -67.2h6.1" stroke="white" stroke-opacity=".45" stroke-width="3" stroke-dasharray="2.4 2"/>
-<path d="M2.5 -56.2h6.1" stroke="white" stroke-opacity=".45" stroke-width="3" stroke-dasharray="2.4 2"/>
-<path d="M2.5 -45.2h6.1" stroke="white" stroke-opacity=".45" stroke-width="3" stroke-dasharray="2.4 2"/>
-<path d="M2.5 -34.2h6.1" stroke="white" stroke-opacity=".45" stroke-width="3" stroke-dasharray="2.4 2"/>
-<path d="M2.5 -23.2h6.1" stroke="white" stroke-opacity=".45" stroke-width="3" stroke-dasharray="2.4 2"/>
-<path d="M2.5 -12.2h6.1" stroke="white" stroke-opacity=".45" stroke-width="3" stroke-dasharray="2.4 2"/>
-<path d="M0 -98.2l4.5-8h11.1l-4.5 8Z"/>
+<path d="M0 0v-104.7h11.1V0Z M11.1 0v-104.7l4.5-8v104.7Z"/><path d="M0 0v-104.7h11.1V0Z" fill="black" opacity="0.28"/><path d="M11.1 0v-104.7l4.5-8v104.7Z" fill="black" opacity="0.55"/>
+<path d="M2.5 -95.7h6.1" stroke="white" stroke-opacity=".45" stroke-width="3" stroke-dasharray="2.4 2"/>
+<path d="M2.5 -84.7h6.1" stroke="white" stroke-opacity=".45" stroke-width="3" stroke-dasharray="2.4 2"/>
+<path d="M2.5 -73.7h6.1" stroke="white" stroke-opacity=".45" stroke-width="3" stroke-dasharray="2.4 2"/>
+<path d="M2.5 -62.7h6.1" stroke="white" stroke-opacity=".45" stroke-width="3" stroke-dasharray="2.4 2"/>
+<path d="M2.5 -51.7h6.1" stroke="white" stroke-opacity=".45" stroke-width="3" stroke-dasharray="2.4 2"/>
+<path d="M2.5 -40.7h6.1" stroke="white" stroke-opacity=".45" stroke-width="3" stroke-dasharray="2.4 2"/>
+<path d="M2.5 -29.7h6.1" stroke="white" stroke-opacity=".45" stroke-width="3" stroke-dasharray="2.4 2"/>
+<path d="M2.5 -18.7h6.1" stroke="white" stroke-opacity=".45" stroke-width="3" stroke-dasharray="2.4 2"/>
+<path d="M0 -104.7l4.5-8h11.1l-4.5 8Z"/>
 </g></g>
 <g transform="translate(85.5 348)" fill="#6b3226">
 <g class="tower" style="animation-delay:0.22s">
@@ -1285,17 +1287,16 @@ text {font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,A
 </g></g>
 <g transform="translate(63.8 360)" fill="#e0593a">
 <g class="tower" style="animation-delay:0.23s">
-<path d="M0 0v-110.9h11.1V0Z M11.1 0v-110.9l4.5-8v110.9Z"/><path d="M0 0v-110.9h11.1V0Z" fill="black" opacity="0.28"/><path d="M11.1 0v-110.9l4.5-8v110.9Z" fill="black" opacity="0.55"/>
-<path d="M2.5 -101.9h6.1" stroke="white" stroke-opacity=".45" stroke-width="3" stroke-dasharray="2.4 2"/>
-<path d="M2.5 -90.9h6.1" stroke="white" stroke-opacity=".45" stroke-width="3" stroke-dasharray="2.4 2"/>
-<path d="M2.5 -79.9h6.1" stroke="white" stroke-opacity=".45" stroke-width="3" stroke-dasharray="2.4 2"/>
-<path d="M2.5 -68.9h6.1" stroke="white" stroke-opacity=".45" stroke-width="3" stroke-dasharray="2.4 2"/>
-<path d="M2.5 -57.9h6.1" stroke="white" stroke-opacity=".45" stroke-width="3" stroke-dasharray="2.4 2"/>
-<path d="M2.5 -46.9h6.1" stroke="white" stroke-opacity=".45" stroke-width="3" stroke-dasharray="2.4 2"/>
-<path d="M2.5 -35.9h6.1" stroke="white" stroke-opacity=".45" stroke-width="3" stroke-dasharray="2.4 2"/>
-<path d="M2.5 -24.9h6.1" stroke="white" stroke-opacity=".45" stroke-width="3" stroke-dasharray="2.4 2"/>
-<path d="M2.5 -13.9h6.1" stroke="white" stroke-opacity=".45" stroke-width="3" stroke-dasharray="2.4 2"/>
-<path d="M0 -110.9l4.5-8h11.1l-4.5 8Z"/>
+<path d="M0 0v-104.7h11.1V0Z M11.1 0v-104.7l4.5-8v104.7Z"/><path d="M0 0v-104.7h11.1V0Z" fill="black" opacity="0.28"/><path d="M11.1 0v-104.7l4.5-8v104.7Z" fill="black" opacity="0.55"/>
+<path d="M2.5 -95.7h6.1" stroke="white" stroke-opacity=".45" stroke-width="3" stroke-dasharray="2.4 2"/>
+<path d="M2.5 -84.7h6.1" stroke="white" stroke-opacity=".45" stroke-width="3" stroke-dasharray="2.4 2"/>
+<path d="M2.5 -73.7h6.1" stroke="white" stroke-opacity=".45" stroke-width="3" stroke-dasharray="2.4 2"/>
+<path d="M2.5 -62.7h6.1" stroke="white" stroke-opacity=".45" stroke-width="3" stroke-dasharray="2.4 2"/>
+<path d="M2.5 -51.7h6.1" stroke="white" stroke-opacity=".45" stroke-width="3" stroke-dasharray="2.4 2"/>
+<path d="M2.5 -40.7h6.1" stroke="white" stroke-opacity=".45" stroke-width="3" stroke-dasharray="2.4 2"/>
+<path d="M2.5 -29.7h6.1" stroke="white" stroke-opacity=".45" stroke-width="3" stroke-dasharray="2.4 2"/>
+<path d="M2.5 -18.7h6.1" stroke="white" stroke-opacity=".45" stroke-width="3" stroke-dasharray="2.4 2"/>
+<path d="M0 -104.7l4.5-8h11.1l-4.5 8Z"/>
 </g></g>
 <g transform="translate(80.5 360)" fill="#a8432c">
 <g class="tower" style="animation-delay:0.26s">
@@ -1510,27 +1511,28 @@ text {font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,A
 </g>
 <g transform="translate(918.2 360)" fill="#e0593a">
 <g class="tower" style="animation-delay:1.76s">
-<path d="M0 0v-98.2h11.1V0Z M11.1 0v-98.2l4.5-8v98.2Z"/><path d="M0 0v-98.2h11.1V0Z" fill="black" opacity="0.28"/><path d="M11.1 0v-98.2l4.5-8v98.2Z" fill="black" opacity="0.55"/>
-<path d="M2.5 -89.2h6.1" stroke="white" stroke-opacity=".45" stroke-width="3" stroke-dasharray="2.4 2"/>
-<path d="M2.5 -78.2h6.1" stroke="white" stroke-opacity=".45" stroke-width="3" stroke-dasharray="2.4 2"/>
-<path d="M2.5 -67.2h6.1" stroke="white" stroke-opacity=".45" stroke-width="3" stroke-dasharray="2.4 2"/>
-<path d="M2.5 -56.2h6.1" stroke="white" stroke-opacity=".45" stroke-width="3" stroke-dasharray="2.4 2"/>
-<path d="M2.5 -45.2h6.1" stroke="white" stroke-opacity=".45" stroke-width="3" stroke-dasharray="2.4 2"/>
-<path d="M2.5 -34.2h6.1" stroke="white" stroke-opacity=".45" stroke-width="3" stroke-dasharray="2.4 2"/>
-<path d="M2.5 -23.2h6.1" stroke="white" stroke-opacity=".45" stroke-width="3" stroke-dasharray="2.4 2"/>
-<path d="M2.5 -12.2h6.1" stroke="white" stroke-opacity=".45" stroke-width="3" stroke-dasharray="2.4 2"/>
-<path d="M0 -98.2l4.5-8h11.1l-4.5 8Z"/>
+<path d="M0 0v-104.7h11.1V0Z M11.1 0v-104.7l4.5-8v104.7Z"/><path d="M0 0v-104.7h11.1V0Z" fill="black" opacity="0.28"/><path d="M11.1 0v-104.7l4.5-8v104.7Z" fill="black" opacity="0.55"/>
+<path d="M2.5 -95.7h6.1" stroke="white" stroke-opacity=".45" stroke-width="3" stroke-dasharray="2.4 2"/>
+<path d="M2.5 -84.7h6.1" stroke="white" stroke-opacity=".45" stroke-width="3" stroke-dasharray="2.4 2"/>
+<path d="M2.5 -73.7h6.1" stroke="white" stroke-opacity=".45" stroke-width="3" stroke-dasharray="2.4 2"/>
+<path d="M2.5 -62.7h6.1" stroke="white" stroke-opacity=".45" stroke-width="3" stroke-dasharray="2.4 2"/>
+<path d="M2.5 -51.7h6.1" stroke="white" stroke-opacity=".45" stroke-width="3" stroke-dasharray="2.4 2"/>
+<path d="M2.5 -40.7h6.1" stroke="white" stroke-opacity=".45" stroke-width="3" stroke-dasharray="2.4 2"/>
+<path d="M2.5 -29.7h6.1" stroke="white" stroke-opacity=".45" stroke-width="3" stroke-dasharray="2.4 2"/>
+<path d="M2.5 -18.7h6.1" stroke="white" stroke-opacity=".45" stroke-width="3" stroke-dasharray="2.4 2"/>
+<path d="M0 -104.7l4.5-8h11.1l-4.5 8Z"/>
 </g></g>
 <g transform="translate(42.0 372)" fill="#a8432c">
 <g class="tower" style="animation-delay:0.24s">
-<path d="M0 0v-74.1h11.1V0Z M11.1 0v-74.1l4.5-8v74.1Z"/><path d="M0 0v-74.1h11.1V0Z" fill="black" opacity="0.28"/><path d="M11.1 0v-74.1l4.5-8v74.1Z" fill="black" opacity="0.55"/>
-<path d="M2.5 -65.1h6.1" stroke="white" stroke-opacity=".45" stroke-width="3" stroke-dasharray="2.4 2"/>
-<path d="M2.5 -54.1h6.1" stroke="white" stroke-opacity=".45" stroke-width="3" stroke-dasharray="2.4 2"/>
-<path d="M2.5 -43.1h6.1" stroke="white" stroke-opacity=".45" stroke-width="3" stroke-dasharray="2.4 2"/>
-<path d="M2.5 -32.1h6.1" stroke="white" stroke-opacity=".45" stroke-width="3" stroke-dasharray="2.4 2"/>
-<path d="M2.5 -21.1h6.1" stroke="white" stroke-opacity=".45" stroke-width="3" stroke-dasharray="2.4 2"/>
-<path d="M2.5 -10.1h6.1" stroke="white" stroke-opacity=".45" stroke-width="3" stroke-dasharray="2.4 2"/>
-<path d="M0 -74.1l4.5-8h11.1l-4.5 8Z"/>
+<path d="M0 0v-83.1h11.1V0Z M11.1 0v-83.1l4.5-8v83.1Z"/><path d="M0 0v-83.1h11.1V0Z" fill="black" opacity="0.28"/><path d="M11.1 0v-83.1l4.5-8v83.1Z" fill="black" opacity="0.55"/>
+<path d="M2.5 -74.1h6.1" stroke="white" stroke-opacity=".45" stroke-width="3" stroke-dasharray="2.4 2"/>
+<path d="M2.5 -63.1h6.1" stroke="white" stroke-opacity=".45" stroke-width="3" stroke-dasharray="2.4 2"/>
+<path d="M2.5 -52.1h6.1" stroke="white" stroke-opacity=".45" stroke-width="3" stroke-dasharray="2.4 2"/>
+<path d="M2.5 -41.1h6.1" stroke="white" stroke-opacity=".45" stroke-width="3" stroke-dasharray="2.4 2"/>
+<path d="M2.5 -30.1h6.1" stroke="white" stroke-opacity=".45" stroke-width="3" stroke-dasharray="2.4 2"/>
+<path d="M2.5 -19.1h6.1" stroke="white" stroke-opacity=".45" stroke-width="3" stroke-dasharray="2.4 2"/>
+<path d="M2.5 -8.1h6.1" stroke="white" stroke-opacity=".45" stroke-width="3" stroke-dasharray="2.4 2"/>
+<path d="M0 -83.1l4.5-8h11.1l-4.5 8Z"/>
 </g></g>
 <g transform="translate(58.8 372)" fill="#e0593a">
 <g class="tower" style="animation-delay:0.27s">
@@ -1685,9 +1687,14 @@ text {font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,A
 <g transform="translate(460.9 372)" fill="#262930">
 <path d="M0 0.0l4.5-8h11.1l-4.5 8Z"/>
 </g>
-<g transform="translate(477.6 372)" fill="#262930">
-<path d="M0 0.0l4.5-8h11.1l-4.5 8Z"/>
-</g>
+<g transform="translate(477.6 372)" fill="#6b3226">
+<g class="tower" style="animation-delay:1.02s">
+<path d="M0 0v-49.5h11.1V0Z M11.1 0v-49.5l4.5-8v49.5Z"/><path d="M0 0v-49.5h11.1V0Z" fill="black" opacity="0.28"/><path d="M11.1 0v-49.5l4.5-8v49.5Z" fill="black" opacity="0.55"/>
+<path d="M2.5 -40.5h6.1" stroke="white" stroke-opacity=".45" stroke-width="3" stroke-dasharray="2.4 2"/>
+<path d="M2.5 -29.5h6.1" stroke="white" stroke-opacity=".45" stroke-width="3" stroke-dasharray="2.4 2"/>
+<path d="M2.5 -18.5h6.1" stroke="white" stroke-opacity=".45" stroke-width="3" stroke-dasharray="2.4 2"/>
+<path d="M0 -49.5l4.5-8h11.1l-4.5 8Z"/>
+</g></g>
 <g transform="translate(494.4 372)" fill="#262930">
 <path d="M0 0.0l4.5-8h11.1l-4.5 8Z"/>
 </g>
@@ -1782,16 +1789,20 @@ text {font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,A
 <g transform="translate(896.5 372)" fill="#262930">
 <path d="M0 0.0l4.5-8h11.1l-4.5 8Z"/>
 </g>
-<g transform="translate(913.2 372)" fill="#6b3226">
+<g transform="translate(913.2 372)" fill="#a8432c">
 <g class="tower" style="animation-delay:1.80s">
-<path d="M0 0v-49.5h11.1V0Z M11.1 0v-49.5l4.5-8v49.5Z"/><path d="M0 0v-49.5h11.1V0Z" fill="black" opacity="0.28"/><path d="M11.1 0v-49.5l4.5-8v49.5Z" fill="black" opacity="0.55"/>
-<path d="M2.5 -40.5h6.1" stroke="white" stroke-opacity=".45" stroke-width="3" stroke-dasharray="2.4 2"/>
-<path d="M2.5 -29.5h6.1" stroke="white" stroke-opacity=".45" stroke-width="3" stroke-dasharray="2.4 2"/>
-<path d="M2.5 -18.5h6.1" stroke="white" stroke-opacity=".45" stroke-width="3" stroke-dasharray="2.4 2"/>
-<path d="M0 -49.5l4.5-8h11.1l-4.5 8Z"/>
+<path d="M0 0v-91.0h11.1V0Z M11.1 0v-91.0l4.5-8v91.0Z"/><path d="M0 0v-91.0h11.1V0Z" fill="black" opacity="0.28"/><path d="M11.1 0v-91.0l4.5-8v91.0Z" fill="black" opacity="0.55"/>
+<path d="M2.5 -82.0h6.1" stroke="white" stroke-opacity=".45" stroke-width="3" stroke-dasharray="2.4 2"/>
+<path d="M2.5 -71.0h6.1" stroke="white" stroke-opacity=".45" stroke-width="3" stroke-dasharray="2.4 2"/>
+<path d="M2.5 -60.0h6.1" stroke="white" stroke-opacity=".45" stroke-width="3" stroke-dasharray="2.4 2"/>
+<path d="M2.5 -49.0h6.1" stroke="white" stroke-opacity=".45" stroke-width="3" stroke-dasharray="2.4 2"/>
+<path d="M2.5 -38.0h6.1" stroke="white" stroke-opacity=".45" stroke-width="3" stroke-dasharray="2.4 2"/>
+<path d="M2.5 -27.0h6.1" stroke="white" stroke-opacity=".45" stroke-width="3" stroke-dasharray="2.4 2"/>
+<path d="M2.5 -16.0h6.1" stroke="white" stroke-opacity=".45" stroke-width="3" stroke-dasharray="2.4 2"/>
+<path d="M0 -91.0l4.5-8h11.1l-4.5 8Z"/>
 </g></g>
-<text class="total" x="44" y="70" font-size="46" font-weight="800">285</text><text class="label full" x="45" y="97" font-size="18">contributions in 12 months</text><text class="label short" x="45" y="112">Contributions</text>
-<text class="total" x="282" y="70" font-size="46" font-weight="800">85</text><text class="label full" x="283" y="97" font-size="18">active days</text><text class="label short" x="283" y="112">Active days</text>
+<text class="total" x="44" y="70" font-size="46" font-weight="800">290</text><text class="label full" x="45" y="97" font-size="18">contributions in 12 months</text><text class="label short" x="45" y="112">Contributions</text>
+<text class="total" x="282" y="70" font-size="46" font-weight="800">87</text><text class="label full" x="283" y="97" font-size="18">active days</text><text class="label short" x="283" y="112">Active days</text>
 <text class="total" x="520" y="70" font-size="46" font-weight="800">17</text><text class="label full" x="521" y="97" font-size="18">day longest streak</text><text class="label short" x="521" y="112">Best streak</text>
 <text class="total" x="758" y="70" font-size="46" font-weight="800">20</text><text class="label full" x="759" y="97" font-size="18">on my best day</text><text class="label short" x="759" y="112">Best day</text>
 </svg>
