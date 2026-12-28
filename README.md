@@ -1,7 +1,7 @@
 <p align="center">
 <picture>
   <source media="(max-width: 680px)" srcset="assets/hero-mobile.svg">
-  <img src="assets/hero.svg" width="100%" alt="Hemant Kumar Sharma · iOS developer and Swift Coding Club lead at Parul University">
+  <img src="assets/hero.svg" width="100%" alt="Hemant Sharma · iOS developer and Swift Coding Club lead at Parul University">
 </picture>
 </p>
 
