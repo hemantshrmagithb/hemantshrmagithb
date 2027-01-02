@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 410" role="img">
-<title>2025-12-28 – 2027-01-01 · 302 contributions in 12 months · 86 active days · 14 day longest streak · 21 on my best day</title>
+<title>2025-12-28 – 2027-01-02 · 302 contributions in 12 months · 86 active days · 14 day longest streak · 21 on my best day</title>
 <style>
 text {font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;fill:#1d1d1f}
 .label {fill:#66666b}
@@ -1778,6 +1778,9 @@ text {font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,A
 <path d="M2.5 -14.2h6.1" stroke="white" stroke-opacity=".45" stroke-width="3" stroke-dasharray="2.4 2"/>
 <path d="M0 -89.2l4.5-8h11.1l-4.5 8Z"/>
 </g></g>
+<g transform="translate(913.2 372)" fill="#e4e4e9">
+<path d="M0 0.0l4.5-8h11.1l-4.5 8Z"/>
+</g>
 <text class="total" x="44" y="70" font-size="46" font-weight="800">302</text><text class="label full" x="45" y="97" font-size="18">contributions in 12 months</text><text class="label short" x="45" y="112">Contributions</text>
 <text class="total" x="282" y="70" font-size="46" font-weight="800">86</text><text class="label full" x="283" y="97" font-size="18">active days</text><text class="label short" x="283" y="112">Active days</text>
 <text class="total" x="520" y="70" font-size="46" font-weight="800">14</text><text class="label full" x="521" y="97" font-size="18">day longest streak</text><text class="label short" x="521" y="112">Best streak</text>
